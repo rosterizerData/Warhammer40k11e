@@ -154,7 +154,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Boons of Nurgle: DEATH GUARD CHARACTER models (not DAEMON PRINCES) may take a Boon of Nurgle instead of another Battle Honour; a duplicate roll means Spawndom"
               },
               {
                 "actionable": true,
@@ -186,8 +187,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Boons of Nurgle: DEATH GUARD CHARACTER models (not DAEMON PRINCES) may take a Boon of Nurgle instead of another Battle Honour; a duplicate roll means Spawndom"
+            "failState": "pass"
           },
           "No model can have more than three Boons of Nurgle.": {
             "evals": [
@@ -403,7 +403,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -421,8 +422,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "noCrusadeXpPoxwalkers": {
             "actions": [
@@ -466,7 +466,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: POXWALKERS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
               },
               {
                 "actionable": true,
@@ -484,8 +485,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: POXWALKERS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
+            "failState": "pass"
           },
           "noCrusadeXpPlagueLegions": {
             "actions": [
@@ -529,7 +529,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: PLAGUE LEGIONS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
               },
               {
                 "actionable": true,
@@ -547,8 +548,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: PLAGUE LEGIONS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
+            "failState": "pass"
           }
         }
       },
@@ -1182,13 +1182,13 @@
                     "value"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "Plague Total = world characteristic + plague characteristic"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Plague Total = world characteristic + plague characteristic"
+            "order": 1
           },
           "sumDensity": {
             "actions": [
@@ -1231,13 +1231,13 @@
                     "value"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "Plague Total = world characteristic + plague characteristic"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Plague Total = world characteristic + plague characteristic"
+            "order": 1
           },
           "sumVulnerability": {
             "actions": [
@@ -1280,13 +1280,13 @@
                     "value"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "Plague Total = world characteristic + plague characteristic"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Plague Total = world characteristic + plague characteristic"
+            "order": 1
           },
           "Quest failed: Population Density is 0.": {
             "evals": [
@@ -1351,7 +1351,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "all three Plague Totals are exactly 7"
               },
               {
                 "actionable": true,
@@ -1398,8 +1399,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 5,
-            "note": "all three Plague Totals are exactly 7"
+            "order": 5
           }
         }
       }
@@ -5184,7 +5184,8 @@
                     "designation"
                   ]
                 ],
-                "value": "Foetid Bloat-drone"
+                "value": "Foetid Bloat-drone",
+                "note": "Contagion Engines detachment, Warped and Rusted Animus: these units have the CONTAGION ENGINE keyword (no other source grants it)"
               },
               {
                 "actionable": true,
@@ -5224,8 +5225,7 @@
               }
             ],
             "evaluate": "OR",
-            "failState": "error",
-            "note": "Contagion Engines detachment, Warped and Rusted Animus: these units have the CONTAGION ENGINE keyword (no other source grants it)"
+            "failState": "error"
           }
         }
       },
@@ -9920,13 +9920,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {
@@ -15635,13 +15635,13 @@
                     "current"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "each Blessing of Nurgle adds 1 Crusade point when determining Crusade Blessings"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each Blessing of Nurgle adds 1 Crusade point when determining Crusade Blessings"
+            "order": 1
           }
         }
       },

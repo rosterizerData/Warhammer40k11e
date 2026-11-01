@@ -47,7 +47,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -65,8 +66,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagDeathwatch": {
             "actions": [
@@ -96,7 +96,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -114,8 +115,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagInquisitorialAgents": {
             "actions": [
@@ -145,7 +145,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -163,8 +164,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPuritan": {
             "actions": [
@@ -194,7 +194,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -212,8 +213,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagRadical": {
             "actions": [
@@ -243,7 +243,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -261,8 +262,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagVoidfarers": {
             "actions": [
@@ -292,7 +292,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -310,8 +311,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeNotPuritan": {
             "actions": [
@@ -341,7 +341,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -359,8 +360,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "crusadeNotRadical": {
             "actions": [
@@ -390,7 +390,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -408,8 +409,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           }
         }
       },
@@ -540,12 +540,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Vermilion-level Assets: unique Battle Honours awarded by a Shadow Operation's outcome to AGENTS OF THE IMPERIUM CHARACTERS"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Vermilion-level Assets: unique Battle Honours awarded by a Shadow Operation's outcome to AGENTS OF THE IMPERIUM CHARACTERS"
+            "failState": "pass"
           },
           "crusadeShowAlignment": {
             "actions": [
@@ -576,7 +576,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -594,8 +595,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "alignmentPuritan": {
             "actions": [
@@ -625,7 +625,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "PURITAN keyword (gained from Battle Traits such as Intolerant Zeal); the crusadeTag rules then admit PURITAN-only honours"
               },
               {
                 "actionable": true,
@@ -644,8 +645,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "PURITAN keyword (gained from Battle Traits such as Intolerant Zeal); the crusadeTag rules then admit PURITAN-only honours"
+            "order": 1
           },
           "alignmentRadical": {
             "actions": [
@@ -675,7 +675,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "RADICAL keyword (gained from Battle Traits such as Extreme Methods)"
               },
               {
                 "actionable": true,
@@ -694,8 +695,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "RADICAL keyword (gained from Battle Traits such as Extreme Methods)"
+            "order": 1
           }
         },
         "stats": {
@@ -1224,12 +1224,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {
@@ -1325,12 +1325,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {
@@ -1421,12 +1421,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {
@@ -1577,12 +1577,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {
@@ -3287,13 +3287,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Void Trader in your Crusade force.": {
             "evals": [

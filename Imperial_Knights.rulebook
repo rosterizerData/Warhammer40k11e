@@ -155,7 +155,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -187,8 +188,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowMastery": {
             "actions": [
@@ -219,7 +219,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -251,8 +252,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowChivalricPoints": {
             "actions": [
@@ -283,7 +283,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -315,8 +316,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "masteryCrusadePt": {
             "actions": [
@@ -347,7 +347,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Add 1 to an IMPERIAL KNIGHTS unit's Crusade points while its pilot has a Mastery"
               },
               {
                 "actionable": true,
@@ -365,8 +366,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Add 1 to an IMPERIAL KNIGHTS unit's Crusade points while its pilot has a Mastery"
+            "failState": "pass"
           },
           "tierObduracyAspiring": {
             "actions": [
@@ -2372,7 +2372,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: Freeblade pilots may bear the Burdens"
               },
               {
                 "actionable": true,
@@ -2390,8 +2391,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: Freeblade pilots may bear the Burdens"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -2535,7 +2535,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -2553,8 +2554,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeShowSwornAlignment": {
             "actions": [
@@ -2585,7 +2585,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -2617,8 +2618,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowMastery": {
             "actions": [
@@ -2649,7 +2649,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -2681,8 +2682,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowChivalricPoints": {
             "actions": [
@@ -2713,7 +2713,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -2745,8 +2746,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "masteryCrusadePt": {
             "actions": [
@@ -2777,7 +2777,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Add 1 to an IMPERIAL KNIGHTS unit's Crusade points while its pilot has a Mastery"
               },
               {
                 "actionable": true,
@@ -2795,8 +2796,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Add 1 to an IMPERIAL KNIGHTS unit's Crusade points while its pilot has a Mastery"
+            "failState": "pass"
           },
           "tierObduracyAspiring": {
             "actions": [
@@ -4802,7 +4802,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: Freeblade pilots may bear the Burdens"
               },
               {
                 "actionable": true,
@@ -4820,8 +4821,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: Freeblade pilots may bear the Burdens"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -5252,7 +5252,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "info",
+            "failState": "warning",
             "order": 5
           }
         }
@@ -7595,13 +7595,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

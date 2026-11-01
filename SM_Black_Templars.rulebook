@@ -273,13 +273,13 @@
                     "tracked",
                     "Relic Fragments"
                   ]
-                }
+                },
+                "note": "gained minus the Relic Fragments spent on Reclaimed Relics"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "gained minus the Relic Fragments spent on Reclaimed Relics"
+            "order": 1
           },
           "Your Reclaimed Relics cost more Relic Fragments than your Crusade force has gained.": {
             "evals": [
@@ -358,7 +358,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Relic Bearers: a BLACK TEMPLARS INFANTRY unit of Blooded rank or higher may bear one Reclaimed Relic"
               },
               {
                 "actionable": true,
@@ -390,8 +391,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Relic Bearers: a BLACK TEMPLARS INFANTRY unit of Blooded rank or higher may bear one Reclaimed Relic"
+            "failState": "pass"
           },
           "One Reclaimed Relic per unit.": {
             "evals": [
@@ -455,7 +455,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Anoint a Champion: the EMPEROR’S CHAMPION gains one Champion’s Virtue at the end of each battle instead of XP"
               },
               {
                 "actionable": true,
@@ -473,8 +474,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Anoint a Champion: the EMPEROR’S CHAMPION gains one Champion’s Virtue at the end of each battle instead of XP"
+            "failState": "pass"
           },
           "emperorsChampionCrusade": {
             "actions": [
@@ -518,7 +518,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "the Emperor’s Champion cannot earn XP; its Battle Honours are its Champion’s Virtues"
               },
               {
                 "actionable": true,
@@ -536,8 +537,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the Emperor’s Champion cannot earn XP; its Battle Honours are its Champion’s Virtues"
+            "failState": "pass"
           },
           "noChapterMaster": {
             "actions": [
@@ -567,12 +567,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Black Templars have no Chapter Master seat"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Black Templars have no Chapter Master seat"
+            "failState": "pass"
           }
         }
       },
@@ -7985,13 +7985,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Penitent's Roar in your Crusade force.": {
             "evals": [

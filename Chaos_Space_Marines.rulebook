@@ -101,7 +101,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Chaos Boons: HERETIC ASTARTES CHARACTER models (not DAEMON models) may take a Chaos Boon instead of another Battle Honour; a duplicate D33 roll means Spawndom"
               },
               {
                 "actionable": true,
@@ -119,8 +120,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Chaos Boons: HERETIC ASTARTES CHARACTER models (not DAEMON models) may take a Chaos Boon instead of another Battle Honour; a duplicate D33 roll means Spawndom"
+            "failState": "pass"
           },
           "No model can have more than three Chaos Boons.": {
             "evals": [
@@ -170,7 +170,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -188,8 +189,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowChaosPoints": {
             "actions": [
@@ -220,7 +220,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -238,8 +239,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowDarkDestiny": {
             "actions": [
@@ -270,7 +270,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -288,8 +289,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "warbandChampionKeyword": {
             "actions": [
@@ -359,7 +359,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "Dark Destiny: up to three extra Battle Honours on the Warband Champion"
               },
               {
                 "actionable": true,
@@ -377,8 +378,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Dark Destiny: up to three extra Battle Honours on the Warband Champion"
+            "failState": "pass"
           },
           "allowDaemonWeapon": {
             "actions": [
@@ -408,7 +408,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Daemon Weapons: a HERETIC ASTARTES CHARACTER that completes a Glory Agenda may claim one Daemon Weapon"
               },
               {
                 "actionable": true,
@@ -426,8 +427,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Daemon Weapons: a HERETIC ASTARTES CHARACTER that completes a Glory Agenda may claim one Daemon Weapon"
+            "failState": "pass"
           },
           "A model can have only one Daemon Weapon.": {
             "evals": [
@@ -1458,7 +1458,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1476,8 +1477,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagLordDiscordant": {
             "actions": [
@@ -1507,7 +1507,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1525,8 +1526,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagWarpsmith": {
             "actions": [
@@ -1556,7 +1556,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1574,8 +1575,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeNotDamned": {
             "actions": [
@@ -1605,7 +1605,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -1623,8 +1624,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "allowChaosBoonDamned": {
             "actions": [
@@ -1654,7 +1654,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Mortal Empowerment: a DAMNED unit that destroyed enemy units can gain one Chaos Boon"
               },
               {
                 "actionable": true,
@@ -1672,8 +1673,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Mortal Empowerment: a DAMNED unit that destroyed enemy units can gain one Chaos Boon"
+            "failState": "pass"
           },
           "No model can have more than three Chaos Boons.": {
             "evals": [
@@ -27829,13 +27829,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

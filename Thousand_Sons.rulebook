@@ -154,7 +154,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Boons of Tzeentch: THOUSAND SONS CHARACTER models (not DAEMON PRINCES) may take a Boon of Tzeentch instead of another Battle Honour; a duplicate D33 roll means Spawndom"
               },
               {
                 "actionable": true,
@@ -172,8 +173,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Boons of Tzeentch: THOUSAND SONS CHARACTER models (not DAEMON PRINCES) may take a Boon of Tzeentch instead of another Battle Honour; a duplicate D33 roll means Spawndom"
+            "failState": "pass"
           },
           "No model can have more than three Boons of Tzeentch.": {
             "evals": [
@@ -223,7 +223,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -255,8 +256,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowLorePoints": {
             "actions": [
@@ -287,7 +287,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -319,8 +320,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowArcanaPoints": {
             "actions": [
@@ -351,7 +351,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -383,8 +384,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowCultRank": {
             "actions": [
@@ -415,7 +415,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -447,8 +448,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "Tzaangor Shamans can never progress further than Aelementus.": {
             "evals": [
@@ -464,7 +464,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "only checked in Narrative play (stored stat values survive a switch to Matched play)"
               },
               {
                 "actionable": true,
@@ -498,8 +499,7 @@
               }
             ],
             "evaluate": "OR",
-            "failState": "error",
-            "note": "only checked in Narrative play (stored stat values survive a switch to Matched play)"
+            "failState": "error"
           },
           "allowGreatCultBattleHonour": {
             "actions": [
@@ -529,7 +529,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Great Cult Battle Honours: the reward of a Diabolic Ritual rank in the Character's Great Cult (deduct the Lore and Arcana points and pay the 1RP Diabolic Ritual Requisition)"
               },
               {
                 "actionable": true,
@@ -561,8 +562,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Great Cult Battle Honours: the reward of a Diabolic Ritual rank in the Character's Great Cult (deduct the Lore and Arcana points and pay the 1RP Diabolic Ritual Requisition)"
+            "failState": "pass"
           },
           "A Character can hold at most one Great Cult Battle Honour per rank (three in all).": {
             "evals": [
@@ -864,7 +864,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -882,8 +883,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagRubricae": {
             "actions": [
@@ -913,7 +913,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -931,8 +932,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeNotTzaangorShaman": {
             "actions": [
@@ -962,7 +962,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -980,8 +981,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "noCrusadeXpScintillatingLegions": {
             "actions": [
@@ -1025,7 +1025,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: SCINTILLATING LEGIONS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
               },
               {
                 "actionable": true,
@@ -1043,8 +1044,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: SCINTILLATING LEGIONS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
+            "failState": "pass"
           }
         }
       },
@@ -7947,13 +7947,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

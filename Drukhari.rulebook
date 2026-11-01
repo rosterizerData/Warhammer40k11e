@@ -189,7 +189,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -207,8 +208,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "ascendantLordKeyword": {
             "actions": [
@@ -320,7 +320,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Kabalite Warriors keyword may take the honours tagged Kabalite Warriors"
               },
               {
                 "actionable": true,
@@ -338,8 +339,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Kabalite Warriors keyword may take the honours tagged Kabalite Warriors"
+            "failState": "pass"
           },
           "crusadeTagHandoftheArchon": {
             "actions": [
@@ -369,7 +369,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Hand of the Archon keyword may take the honours tagged Hand of the Archon"
               },
               {
                 "actionable": true,
@@ -387,8 +388,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Hand of the Archon keyword may take the honours tagged Hand of the Archon"
+            "failState": "pass"
           },
           "crusadeTagWyches": {
             "actions": [
@@ -418,7 +418,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Wyches keyword may take the honours tagged Wyches"
               },
               {
                 "actionable": true,
@@ -436,8 +437,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Wyches keyword may take the honours tagged Wyches"
+            "failState": "pass"
           },
           "crusadeTagWracks": {
             "actions": [
@@ -467,7 +467,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Wracks keyword may take the honours tagged Wracks"
               },
               {
                 "actionable": true,
@@ -485,8 +486,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Wracks keyword may take the honours tagged Wracks"
+            "failState": "pass"
           },
           "crusadeTagHaemonculusCovens": {
             "actions": [
@@ -516,7 +516,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Haemonculus Covens keyword may take the honours tagged Haemonculus Covens"
               },
               {
                 "actionable": true,
@@ -534,8 +535,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Haemonculus Covens keyword may take the honours tagged Haemonculus Covens"
+            "failState": "pass"
           },
           "crusadeTagKabal": {
             "actions": [
@@ -565,7 +565,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Kabal keyword may take the honours tagged Kabal"
               },
               {
                 "actionable": true,
@@ -583,8 +584,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Kabal keyword may take the honours tagged Kabal"
+            "failState": "pass"
           },
           "crusadeTagWychCult": {
             "actions": [
@@ -614,7 +614,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Wych Cult keyword may take the honours tagged Wych Cult"
               },
               {
                 "actionable": true,
@@ -632,8 +633,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Wych Cult keyword may take the honours tagged Wych Cult"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -691,7 +691,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Kabalite Warriors keyword may take the honours tagged Kabalite Warriors"
               },
               {
                 "actionable": true,
@@ -709,8 +710,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Kabalite Warriors keyword may take the honours tagged Kabalite Warriors"
+            "failState": "pass"
           },
           "crusadeTagHandoftheArchon": {
             "actions": [
@@ -740,7 +740,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Hand of the Archon keyword may take the honours tagged Hand of the Archon"
               },
               {
                 "actionable": true,
@@ -758,8 +759,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Hand of the Archon keyword may take the honours tagged Hand of the Archon"
+            "failState": "pass"
           },
           "crusadeTagWyches": {
             "actions": [
@@ -789,7 +789,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Wyches keyword may take the honours tagged Wyches"
               },
               {
                 "actionable": true,
@@ -807,8 +808,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Wyches keyword may take the honours tagged Wyches"
+            "failState": "pass"
           },
           "crusadeTagWracks": {
             "actions": [
@@ -838,7 +838,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Wracks keyword may take the honours tagged Wracks"
               },
               {
                 "actionable": true,
@@ -856,8 +857,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Wracks keyword may take the honours tagged Wracks"
+            "failState": "pass"
           },
           "crusadeTagHaemonculusCovens": {
             "actions": [
@@ -887,7 +887,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Haemonculus Covens keyword may take the honours tagged Haemonculus Covens"
               },
               {
                 "actionable": true,
@@ -905,8 +906,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Haemonculus Covens keyword may take the honours tagged Haemonculus Covens"
+            "failState": "pass"
           },
           "crusadeTagKabal": {
             "actions": [
@@ -936,7 +936,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Kabal keyword may take the honours tagged Kabal"
               },
               {
                 "actionable": true,
@@ -954,8 +955,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Kabal keyword may take the honours tagged Kabal"
+            "failState": "pass"
           },
           "crusadeTagWychCult": {
             "actions": [
@@ -985,7 +985,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Wych Cult keyword may take the honours tagged Wych Cult"
               },
               {
                 "actionable": true,
@@ -1003,8 +1004,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Wych Cult keyword may take the honours tagged Wych Cult"
+            "failState": "pass"
           }
         }
       },
@@ -1410,13 +1410,13 @@
                     "current"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "Power = districts controlled"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Power = districts controlled"
+            "order": 1
           },
           "crusadePts1": {
             "actions": [
@@ -1449,13 +1449,13 @@
                     "current"
                   ]
                 ],
-                "min": 1
+                "min": 1,
+                "note": "+1 Crusade point per two districts controlled (rounding up)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 2,
-            "note": "+1 Crusade point per two districts controlled (rounding up)"
+            "order": 2
           },
           "crusadePts2": {
             "actions": [
@@ -1488,13 +1488,13 @@
                     "current"
                   ]
                 ],
-                "min": 3
+                "min": 3,
+                "note": "+1 Crusade point per two districts controlled (rounding up)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "+1 Crusade point per two districts controlled (rounding up)"
+            "order": 3
           },
           "crusadePts3": {
             "actions": [
@@ -1527,13 +1527,13 @@
                     "current"
                   ]
                 ],
-                "min": 5
+                "min": 5,
+                "note": "+1 Crusade point per two districts controlled (rounding up)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "+1 Crusade point per two districts controlled (rounding up)"
+            "order": 4
           },
           "crusadePts4": {
             "actions": [
@@ -1566,13 +1566,13 @@
                     "current"
                   ]
                 ],
-                "min": 7
+                "min": 7,
+                "note": "+1 Crusade point per two districts controlled (rounding up)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 5,
-            "note": "+1 Crusade point per two districts controlled (rounding up)"
+            "order": 5
           },
           "crusadePts5": {
             "actions": [
@@ -1605,13 +1605,13 @@
                     "current"
                   ]
                 ],
-                "min": 9
+                "min": 9,
+                "note": "+1 Crusade point per two districts controlled (rounding up)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 6,
-            "note": "+1 Crusade point per two districts controlled (rounding up)"
+            "order": 6
           },
           "crusadePts6": {
             "actions": [
@@ -1644,13 +1644,13 @@
                     "current"
                   ]
                 ],
-                "min": 11
+                "min": 11,
+                "note": "+1 Crusade point per two districts controlled (rounding up)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 7,
-            "note": "+1 Crusade point per two districts controlled (rounding up)"
+            "order": 7
           }
         }
       }
@@ -12386,13 +12386,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

@@ -341,7 +341,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -359,8 +360,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagMinistorumPriest": {
             "actions": [
@@ -390,7 +390,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -408,8 +409,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagOfficer": {
             "actions": [
@@ -439,7 +439,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -457,8 +458,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagOgryn": {
             "actions": [
@@ -488,7 +488,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -506,8 +507,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagRatlings": {
             "actions": [
@@ -537,7 +537,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -555,8 +556,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagRegiment": {
             "actions": [
@@ -586,7 +586,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -604,8 +605,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagTempestusScions": {
             "actions": [
@@ -635,7 +635,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -653,8 +654,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "allowPersonalCommendation": {
             "actions": [
@@ -684,7 +684,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Personal Commendations: bought with Commendation points at the end of a Tour of Duty; an OFFICER may hold two, other units one; not EPIC HEROES"
               },
               {
                 "actionable": true,
@@ -702,8 +703,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Personal Commendations: bought with Commendation points at the end of a Tour of Duty; an OFFICER may hold two, other units one; not EPIC HEROES"
+            "failState": "pass"
           },
           "Personal Commendations: one per unit (two for an OFFICER).": {
             "evals": [
@@ -961,7 +961,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Personal Commendations: bought with Commendation points at the end of a Tour of Duty; an OFFICER may hold two, other units one; not EPIC HEROES"
               },
               {
                 "actionable": true,
@@ -979,8 +980,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Personal Commendations: bought with Commendation points at the end of a Tour of Duty; an OFFICER may hold two, other units one; not EPIC HEROES"
+            "failState": "pass"
           },
           "Personal Commendations: one per unit (two for an OFFICER).": {
             "evals": [
@@ -49027,13 +49027,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {
@@ -63572,13 +63572,13 @@
                 "equation": {
                   "operator": "T*O",
                   "value": 8
-                }
+                },
+                "note": "each Regimental Commendation costs 8 Commendation points"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each Regimental Commendation costs 8 Commendation points"
+            "order": 1
           },
           "regimentalCrusadePts": {
             "actions": [
@@ -63677,13 +63677,13 @@
                 "equation": {
                   "operator": "T*O",
                   "value": 3
-                }
+                },
+                "note": "each Regimental Commendation adds 3 Crusade points to the mustered army"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each Regimental Commendation adds 3 Crusade points to the mustered army"
+            "order": 1
           },
           "No more than two Regimental Commendations.": {
             "evals": [

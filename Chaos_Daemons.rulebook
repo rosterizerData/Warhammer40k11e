@@ -154,7 +154,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Khorne keyword may take the honours tagged Khorne"
               },
               {
                 "actionable": true,
@@ -172,8 +173,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Khorne keyword may take the honours tagged Khorne"
+            "failState": "pass"
           },
           "crusadeTagTzeentch": {
             "actions": [
@@ -203,7 +203,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Tzeentch keyword may take the honours tagged Tzeentch"
               },
               {
                 "actionable": true,
@@ -221,8 +222,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Tzeentch keyword may take the honours tagged Tzeentch"
+            "failState": "pass"
           },
           "crusadeTagNurgle": {
             "actions": [
@@ -252,7 +252,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Nurgle keyword may take the honours tagged Nurgle"
               },
               {
                 "actionable": true,
@@ -270,8 +271,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Nurgle keyword may take the honours tagged Nurgle"
+            "failState": "pass"
           },
           "crusadeTagSlaanesh": {
             "actions": [
@@ -301,7 +301,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Slaanesh keyword may take the honours tagged Slaanesh"
               },
               {
                 "actionable": true,
@@ -319,8 +320,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Slaanesh keyword may take the honours tagged Slaanesh"
+            "failState": "pass"
           },
           "allowLocusoftheGods": {
             "actions": [
@@ -350,7 +350,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Loci of the Gods: GREATER DAEMON and HERALD models may take a Locus instead of another Battle Honour (aura: 6\" on a Greater Daemon, 3\" otherwise)"
               },
               {
                 "actionable": true,
@@ -368,8 +369,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Loci of the Gods: GREATER DAEMON and HERALD models may take a Locus instead of another Battle Honour (aura: 6\" on a Greater Daemon, 3\" otherwise)"
+            "failState": "pass"
           },
           "Each model can have only one Locus of the Gods.": {
             "evals": [
@@ -418,7 +418,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Favoured Rewards: a GREATER DAEMON gains one at the end of a round of the Great Game by its god's position (first: Exalted/Greater/Lesser, second: Greater/Lesser, third: Lesser); each reward once per model"
               },
               {
                 "actionable": true,
@@ -478,8 +479,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Favoured Rewards: a GREATER DAEMON gains one at the end of a round of the Great Game by its god's position (first: Exalted/Greater/Lesser, second: Greater/Lesser, third: Lesser); each reward once per model"
+            "failState": "pass"
           }
         }
       },
@@ -597,7 +597,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Khorne keyword may take the honours tagged Khorne"
               },
               {
                 "actionable": true,
@@ -615,8 +616,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Khorne keyword may take the honours tagged Khorne"
+            "failState": "pass"
           },
           "crusadeTagTzeentch": {
             "actions": [
@@ -646,7 +646,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Tzeentch keyword may take the honours tagged Tzeentch"
               },
               {
                 "actionable": true,
@@ -664,8 +665,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Tzeentch keyword may take the honours tagged Tzeentch"
+            "failState": "pass"
           },
           "crusadeTagNurgle": {
             "actions": [
@@ -695,7 +695,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Nurgle keyword may take the honours tagged Nurgle"
               },
               {
                 "actionable": true,
@@ -713,8 +714,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Nurgle keyword may take the honours tagged Nurgle"
+            "failState": "pass"
           },
           "crusadeTagSlaanesh": {
             "actions": [
@@ -744,7 +744,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Slaanesh keyword may take the honours tagged Slaanesh"
               },
               {
                 "actionable": true,
@@ -762,8 +763,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Slaanesh keyword may take the honours tagged Slaanesh"
+            "failState": "pass"
           },
           "crusadeTagBloodletters": {
             "actions": [
@@ -793,7 +793,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Bloodletters keyword may take the honours tagged Bloodletters"
               },
               {
                 "actionable": true,
@@ -811,8 +812,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Bloodletters keyword may take the honours tagged Bloodletters"
+            "failState": "pass"
           },
           "crusadeTagHorrors": {
             "actions": [
@@ -842,7 +842,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Horrors keyword may take the honours tagged Horrors"
               },
               {
                 "actionable": true,
@@ -860,8 +861,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Horrors keyword may take the honours tagged Horrors"
+            "failState": "pass"
           },
           "crusadeTagPlaguebearers": {
             "actions": [
@@ -891,7 +891,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Plaguebearers keyword may take the honours tagged Plaguebearers"
               },
               {
                 "actionable": true,
@@ -909,8 +910,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Plaguebearers keyword may take the honours tagged Plaguebearers"
+            "failState": "pass"
           },
           "crusadeTagDaemonettes": {
             "actions": [
@@ -940,7 +940,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Daemonettes keyword may take the honours tagged Daemonettes"
               },
               {
                 "actionable": true,
@@ -958,8 +959,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Daemonettes keyword may take the honours tagged Daemonettes"
+            "failState": "pass"
           }
         }
       },
@@ -5557,13 +5557,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

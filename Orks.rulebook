@@ -207,7 +207,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -225,8 +226,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagMek": {
             "actions": [
@@ -256,7 +256,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -274,8 +275,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagMob": {
             "actions": [
@@ -305,7 +305,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -323,8 +324,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPainboss": {
             "actions": [
@@ -354,7 +354,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -372,8 +373,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPainboy": {
             "actions": [
@@ -403,7 +403,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -421,8 +422,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagSpeedFreeks": {
             "actions": [
@@ -452,7 +452,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Speed Freeks keyword may take the honours tagged Speed Freeks"
               },
               {
                 "actionable": true,
@@ -470,8 +471,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Speed Freeks keyword may take the honours tagged Speed Freeks"
+            "failState": "pass"
           },
           "crusadeTagWalker": {
             "actions": [
@@ -501,7 +501,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Walker keyword may take the honours tagged Walker"
               },
               {
                 "actionable": true,
@@ -519,8 +520,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Walker keyword may take the honours tagged Walker"
+            "failState": "pass"
           },
           "crusadeNotKillaKans": {
             "actions": [
@@ -550,7 +550,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Killa Kans keyword cannot take the honours tagged notKilla Kans"
               },
               {
                 "actionable": true,
@@ -568,8 +569,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Killa Kans keyword cannot take the honours tagged notKilla Kans"
+            "failState": "pass"
           },
           "allowKustomJob": {
             "actions": [
@@ -599,7 +599,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Kustom Jobs: from Stage 2 of the Waaagh!, one Kustom Job per ORKS VEHICLE unit (Kustom Job Requisition, needs a MEK on your Order of Battle)"
               },
               {
                 "actionable": true,
@@ -630,8 +631,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Kustom Jobs: from Stage 2 of the Waaagh!, one Kustom Job per ORKS VEHICLE unit (Kustom Job Requisition, needs a MEK on your Order of Battle)"
+            "failState": "pass"
           },
           "One Kustom Job per vehicle.": {
             "evals": [
@@ -680,7 +680,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Trukk keyword may take the honours tagged Trukk"
               },
               {
                 "actionable": true,
@@ -698,8 +699,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Trukk keyword may take the honours tagged Trukk"
+            "failState": "pass"
           },
           "crusadeTagBattlewagon": {
             "actions": [
@@ -729,7 +729,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Battlewagon keyword may take the honours tagged Battlewagon"
               },
               {
                 "actionable": true,
@@ -747,8 +748,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Battlewagon keyword may take the honours tagged Battlewagon"
+            "failState": "pass"
           },
           "crusadeTagVehicle": {
             "actions": [
@@ -778,7 +778,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Vehicle keyword may take the honours tagged Vehicle"
               },
               {
                 "actionable": true,
@@ -796,8 +797,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Vehicle keyword may take the honours tagged Vehicle"
+            "failState": "pass"
           }
         }
       },
@@ -856,7 +856,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -874,8 +875,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "waaaghBossKeyword": {
             "actions": [
@@ -939,7 +939,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Kustom Jobs: from Stage 2 of the Waaagh!, one Kustom Job per ORKS VEHICLE unit (Kustom Job Requisition, needs a MEK on your Order of Battle)"
               },
               {
                 "actionable": true,
@@ -970,8 +971,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Kustom Jobs: from Stage 2 of the Waaagh!, one Kustom Job per ORKS VEHICLE unit (Kustom Job Requisition, needs a MEK on your Order of Battle)"
+            "failState": "pass"
           },
           "One Kustom Job per vehicle.": {
             "evals": [
@@ -1020,7 +1020,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Trukk keyword may take the honours tagged Trukk"
               },
               {
                 "actionable": true,
@@ -1038,8 +1039,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Trukk keyword may take the honours tagged Trukk"
+            "failState": "pass"
           },
           "crusadeTagBattlewagon": {
             "actions": [
@@ -1069,7 +1069,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Battlewagon keyword may take the honours tagged Battlewagon"
               },
               {
                 "actionable": true,
@@ -1087,8 +1088,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Battlewagon keyword may take the honours tagged Battlewagon"
+            "failState": "pass"
           },
           "crusadeTagWalker": {
             "actions": [
@@ -1118,7 +1118,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Walker keyword may take the honours tagged Walker"
               },
               {
                 "actionable": true,
@@ -1136,8 +1137,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Walker keyword may take the honours tagged Walker"
+            "failState": "pass"
           },
           "crusadeTagSpeedFreeks": {
             "actions": [
@@ -1167,7 +1167,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Speed Freeks keyword may take the honours tagged Speed Freeks"
               },
               {
                 "actionable": true,
@@ -1185,8 +1186,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Speed Freeks keyword may take the honours tagged Speed Freeks"
+            "failState": "pass"
           },
           "crusadeTagVehicle": {
             "actions": [
@@ -1216,7 +1216,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Vehicle keyword may take the honours tagged Vehicle"
               },
               {
                 "actionable": true,
@@ -1234,8 +1235,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Vehicle keyword may take the honours tagged Vehicle"
+            "failState": "pass"
           },
           "allowBestestBossloot": {
             "actions": [
@@ -1265,7 +1265,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Bestest Bossloot: unique Crusade Relics for your Waaagh!boss — one from Stage 3 (Thunderous), a second from Stage 4 (All-Conquering); Bestest Bossloot Requisition, needs a MEK"
               },
               {
                 "actionable": true,
@@ -1296,8 +1297,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Bestest Bossloot: unique Crusade Relics for your Waaagh!boss — one from Stage 3 (Thunderous), a second from Stage 4 (All-Conquering); Bestest Bossloot Requisition, needs a MEK"
+            "failState": "pass"
           },
           "Bestest Bossloot: one relic at Stage 3, two at Stage 4.": {
             "evals": [
@@ -1506,13 +1506,13 @@
                     "value"
                   ]
                 ],
-                "min": 10
+                "min": 10,
+                "note": "each threshold reached adds 1 to the roster's waaaghStage (0 = Gathering … 3 = All-Conquering)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each threshold reached adds 1 to the roster's waaaghStage (0 = Gathering … 3 = All-Conquering)"
+            "order": 1
           },
           "stage3Ability": {
             "actions": [
@@ -1590,13 +1590,13 @@
                     "value"
                   ]
                 ],
-                "min": 25
+                "min": 25,
+                "note": "each threshold reached adds 1 to the roster's waaaghStage (0 = Gathering … 3 = All-Conquering)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each threshold reached adds 1 to the roster's waaaghStage (0 = Gathering … 3 = All-Conquering)"
+            "order": 1
           },
           "stage4Ability": {
             "actions": [
@@ -1660,13 +1660,13 @@
                     "value"
                   ]
                 ],
-                "min": 50
+                "min": 50,
+                "note": "each threshold reached adds 1 to the roster's waaaghStage (0 = Gathering … 3 = All-Conquering)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each threshold reached adds 1 to the roster's waaaghStage (0 = Gathering … 3 = All-Conquering)"
+            "order": 1
           }
         }
       },
@@ -19368,13 +19368,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         }
       },

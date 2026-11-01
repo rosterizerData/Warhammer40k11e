@@ -203,12 +203,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Genestealer Cults Crusade honours: Tactical Strategist (Shrewd Strategy) and Beloved of the Cult"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Genestealer Cults Crusade honours: Tactical Strategist (Shrewd Strategy) and Beloved of the Cult"
+            "failState": "pass"
           }
         }
       },
@@ -489,7 +489,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -507,8 +508,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagHybridMetamorphs": {
             "actions": [
@@ -538,7 +538,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -556,8 +557,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPatriarch": {
             "actions": [
@@ -587,7 +587,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -605,8 +606,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPurestrainGenestealers": {
             "actions": [
@@ -636,7 +636,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -654,8 +655,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "allowCultHonour": {
             "actions": [
@@ -685,12 +685,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Genestealer Cults Crusade honours: Tactical Strategist (Shrewd Strategy) and Beloved of the Cult"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Genestealer Cults Crusade honours: Tactical Strategist (Shrewd Strategy) and Beloved of the Cult"
+            "failState": "pass"
           }
         }
       },
@@ -1384,13 +1384,13 @@
                     "current"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "each Ascension reward adds 1 Crusade point when determining Crusade Blessings"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "each Ascension reward adds 1 Crusade point when determining Crusade Blessings"
+            "order": 1
           },
           "glorious": {
             "actions": [
@@ -3076,14 +3076,14 @@
                     "ranks"
                   ]
                 ],
-                "value": "Purestrain Broodswarm"
+                "value": "Purestrain Broodswarm",
+                "note": "codex: this detachment has the PURESTRAIN tag and cannot be taken with another PURESTRAIN detachment"
               }
             ],
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "codex: this detachment has the PURESTRAIN tag and cannot be taken with another PURESTRAIN detachment"
+            "order": 10
           }
         },
         "stats": {
@@ -9633,13 +9633,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Tactical Strategist in your Crusade force.": {
             "evals": [

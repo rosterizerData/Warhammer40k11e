@@ -485,7 +485,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -503,8 +504,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "allowIdolatorsOffering": {
             "actions": [
@@ -534,7 +534,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Idolators’ Offerings: CHAOS KNIGHTS TITANIC models with Idolator Influence at Wary or better take these instead of other Battle Traits, one per suit location"
               },
               {
                 "actionable": true,
@@ -565,8 +566,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Idolators’ Offerings: CHAOS KNIGHTS TITANIC models with Idolator Influence at Wary or better take these instead of other Battle Traits, one per suit location"
+            "failState": "pass"
           },
           "One Idolators’ Offering per suit location (Legs).": {
             "evals": [
@@ -672,7 +672,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Hunt Tactics: WAR DOG models with War Dog Domination at Wary or better take these instead of other Battle Traits"
               },
               {
                 "actionable": true,
@@ -703,8 +704,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Hunt Tactics: WAR DOG models with War Dog Domination at Wary or better take these instead of other Battle Traits"
+            "failState": "pass"
           },
           "allowDarkBoon": {
             "actions": [
@@ -734,7 +734,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Dark Boons: the benefit of a Pact of Damnation (Path to Damnation Requisition); Minor boons from Dark Gods at Wary, Major only at Aligned Interests; the Cursed Price is a Chaos Knights Battle Scar"
               },
               {
                 "actionable": true,
@@ -765,8 +766,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Dark Boons: the benefit of a Pact of Damnation (Path to Damnation Requisition); Minor boons from Dark Gods at Wary, Major only at Aligned Interests; the Cursed Price is a Chaos Knights Battle Scar"
+            "failState": "pass"
           },
           "A model can have only one Pact of Damnation.": {
             "evals": [
@@ -3358,13 +3358,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Auto-Fury Cacodaemons in your Crusade force.": {
             "evals": [
@@ -4433,7 +4433,8 @@
                     "value"
                   ]
                 ],
-                "value": "Houndpack Lance"
+                "value": "Houndpack Lance",
+                "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
               }
             ],
             "actions": [
@@ -4465,8 +4466,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
+            "order": 3
           },
           "houndpackReset": {
             "evals": [
@@ -4532,7 +4532,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
               }
             ],
             "actions": [
@@ -4576,8 +4577,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
+            "order": 4
           },
           "houndpackNotCharacter": {
             "evals": [
@@ -4696,7 +4696,8 @@
                     "value"
                   ]
                 ],
-                "value": "Houndpack Lance"
+                "value": "Houndpack Lance",
+                "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
               }
             ],
             "actions": [
@@ -4728,8 +4729,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
+            "order": 3
           },
           "houndpackReset": {
             "evals": [
@@ -4795,7 +4795,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
               }
             ],
             "actions": [
@@ -4839,8 +4840,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
+            "order": 4
           },
           "houndpackNotCharacter": {
             "evals": [
@@ -4959,7 +4959,8 @@
                     "value"
                   ]
                 ],
-                "value": "Houndpack Lance"
+                "value": "Houndpack Lance",
+                "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
               }
             ],
             "actions": [
@@ -4991,8 +4992,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
+            "order": 3
           },
           "houndpackReset": {
             "evals": [
@@ -5058,7 +5058,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
               }
             ],
             "actions": [
@@ -5102,8 +5103,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
+            "order": 4
           },
           "houndpackNotCharacter": {
             "evals": [
@@ -5234,7 +5234,8 @@
                     "value"
                   ]
                 ],
-                "value": "Houndpack Lance"
+                "value": "Houndpack Lance",
+                "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
               }
             ],
             "actions": [
@@ -5266,8 +5267,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
+            "order": 3
           },
           "houndpackReset": {
             "evals": [
@@ -5333,7 +5333,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
               }
             ],
             "actions": [
@@ -5377,8 +5378,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
+            "order": 4
           },
           "houndpackNotCharacter": {
             "evals": [
@@ -6995,7 +6995,8 @@
                     "value"
                   ]
                 ],
-                "value": "Houndpack Lance"
+                "value": "Houndpack Lance",
+                "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
               }
             ],
             "actions": [
@@ -7027,8 +7028,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
+            "order": 3
           },
           "houndpackReset": {
             "evals": [
@@ -7094,7 +7094,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
               }
             ],
             "actions": [
@@ -7138,8 +7139,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
+            "order": 4
           },
           "houndpackNotCharacter": {
             "evals": [
@@ -7255,7 +7255,8 @@
                     "value"
                   ]
                 ],
-                "value": "Houndpack Lance"
+                "value": "Houndpack Lance",
+                "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
               }
             ],
             "actions": [
@@ -7287,8 +7288,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "Houndpack Lance: War Dog units have the BATTLELINE keyword; three of them are selected to be CHARACTERS"
+            "order": 3
           },
           "houndpackReset": {
             "evals": [
@@ -7354,7 +7354,8 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
               }
             ],
             "actions": [
@@ -7398,8 +7399,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 4,
-            "note": "a selected War Dog has the CHARACTER keyword: it can be given Enhancements and can be the WARLORD"
+            "order": 4
           },
           "houndpackNotCharacter": {
             "evals": [

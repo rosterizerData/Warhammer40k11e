@@ -1598,12 +1598,12 @@
                     "value"
                   ]
                 ],
-                "value": "Tyrannic War"
+                "value": "Tyrannic War",
+                "note": "campaign reference text for the selected Mission"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextCrusadeBlessingsPariahNexus": {
             "actions": [
@@ -1632,12 +1632,12 @@
                     "value"
                   ]
                 ],
-                "value": "Pariah Nexus"
+                "value": "Pariah Nexus",
+                "note": "campaign reference text for the selected Mission"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextCrusadeBlessingsArmageddon": {
             "actions": [
@@ -1666,12 +1666,12 @@
                     "value"
                   ]
                 ],
-                "value": "Armageddon"
+                "value": "Armageddon",
+                "note": "campaign reference text for the selected Mission"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextCrusadeBlessingsNachmundGauntlet": {
             "actions": [
@@ -1700,12 +1700,12 @@
                     "value"
                   ]
                 ],
-                "value": "Nachmund Gauntlet"
+                "value": "Nachmund Gauntlet",
+                "note": "campaign reference text for the selected Mission"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextArmageddonHellscapes": {
             "actions": [
@@ -1734,12 +1734,12 @@
                     "value"
                   ]
                 ],
-                "value": "Armageddon"
+                "value": "Armageddon",
+                "note": "campaign reference text for the selected Mission"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextArmageddonGatebreakersnarrativegoals": {
             "actions": [
@@ -1768,7 +1768,8 @@
                     "value"
                   ]
                 ],
-                "value": "Armageddon"
+                "value": "Armageddon",
+                "note": "campaign reference text for the selected Mission"
               },
               {
                 "actionable": true,
@@ -1786,8 +1787,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextArmageddonDesecratorsnarrativegoals": {
             "actions": [
@@ -1816,7 +1816,8 @@
                     "value"
                   ]
                 ],
-                "value": "Armageddon"
+                "value": "Armageddon",
+                "note": "campaign reference text for the selected Mission"
               },
               {
                 "actionable": true,
@@ -1834,8 +1835,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextArmageddonMaraudersnarrativegoals": {
             "actions": [
@@ -1864,7 +1864,8 @@
                     "value"
                   ]
                 ],
-                "value": "Armageddon"
+                "value": "Armageddon",
+                "note": "campaign reference text for the selected Mission"
               },
               {
                 "actionable": true,
@@ -1882,8 +1883,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           },
           "campaignTextNachmundGauntletstrategicgoals": {
             "actions": [
@@ -1912,12 +1912,12 @@
                     "value"
                   ]
                 ],
-                "value": "Nachmund Gauntlet"
+                "value": "Nachmund Gauntlet",
+                "note": "campaign reference text for the selected Mission"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "campaign reference text for the selected Mission"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -2938,7 +2938,8 @@
                     "tracked",
                     "Armageddon"
                   ]
-                ]
+                ],
+                "note": "Crusade: Armageddon — the Campaign Master gives each named character one Mighty Champion ability"
               },
               {
                 "actionable": true,
@@ -2956,8 +2957,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: Armageddon — the Campaign Master gives each named character one Mighty Champion ability"
+            "failState": "pass"
           },
           "One Mighty Champion ability per character.": {
             "evals": [
@@ -3052,7 +3052,8 @@
                     "tracked",
                     "Nachmund Gauntlet"
                   ]
-                ]
+                ],
+                "note": "Crusade: Nachmund Gauntlet — the Campaign Master gives each named character one Mighty Champion ability"
               },
               {
                 "actionable": true,
@@ -3070,8 +3071,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: Nachmund Gauntlet — the Campaign Master gives each named character one Mighty Champion ability"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -8068,7 +8068,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -8086,8 +8087,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "crusadeNotInfantry": {
             "actions": [
@@ -8117,7 +8117,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -8135,8 +8136,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "crusadeNotMounted": {
             "actions": [
@@ -8166,7 +8166,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -8184,8 +8185,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "crusadeNotVehicle": {
             "actions": [
@@ -8215,7 +8215,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -8233,8 +8234,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "crusadeNotMonster": {
             "actions": [
@@ -8264,7 +8264,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -8282,8 +8283,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           },
           "allowArmageddonTraits": {
             "actions": [
@@ -8360,7 +8360,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: the faction mechanic honours (Boons, Archeotech, Chapter Command…)"
               },
               {
                 "actionable": true,
@@ -8378,8 +8379,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: the faction mechanic honours (Boons, Archeotech, Chapter Command…)"
+            "failState": "pass"
           },
           "allowNachmundTraits": {
             "actions": [

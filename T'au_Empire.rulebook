@@ -235,7 +235,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Battlesuit keyword may take the honours tagged Battlesuit"
               },
               {
                 "actionable": true,
@@ -253,8 +254,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Battlesuit keyword may take the honours tagged Battlesuit"
+            "failState": "pass"
           },
           "crusadeTagEthereal": {
             "actions": [
@@ -284,7 +284,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Ethereal keyword may take the honours tagged Ethereal"
               },
               {
                 "actionable": true,
@@ -302,8 +303,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Ethereal keyword may take the honours tagged Ethereal"
+            "failState": "pass"
           },
           "crusadeTagPathfinderTeam": {
             "actions": [
@@ -333,7 +333,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Pathfinder Team keyword may take the honours tagged Pathfinder Team"
               },
               {
                 "actionable": true,
@@ -351,8 +352,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Pathfinder Team keyword may take the honours tagged Pathfinder Team"
+            "failState": "pass"
           },
           "crusadeTagStrikeTeam": {
             "actions": [
@@ -382,7 +382,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Strike Team keyword may take the honours tagged Strike Team"
               },
               {
                 "actionable": true,
@@ -400,8 +401,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Strike Team keyword may take the honours tagged Strike Team"
+            "failState": "pass"
           },
           "crusadeTagBreacherTeam": {
             "actions": [
@@ -431,7 +431,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Breacher Team keyword may take the honours tagged Breacher Team"
               },
               {
                 "actionable": true,
@@ -449,8 +450,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Breacher Team keyword may take the honours tagged Breacher Team"
+            "failState": "pass"
           },
           "crusadeTagKroot": {
             "actions": [
@@ -480,7 +480,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Kroot keyword may take the honours tagged Kroot"
               },
               {
                 "actionable": true,
@@ -498,8 +499,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Kroot keyword may take the honours tagged Kroot"
+            "failState": "pass"
           },
           "allowKrootStrain": {
             "actions": [
@@ -529,7 +529,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Strains: a KROOT unit may take a Strain instead of another Battle Trait"
               },
               {
                 "actionable": true,
@@ -547,8 +548,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Strains: a KROOT unit may take a Strain instead of another Battle Trait"
+            "failState": "pass"
           }
         }
       },
@@ -582,7 +582,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Battlesuit keyword may take the honours tagged Battlesuit"
               },
               {
                 "actionable": true,
@@ -600,8 +601,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Battlesuit keyword may take the honours tagged Battlesuit"
+            "failState": "pass"
           },
           "crusadeTagEthereal": {
             "actions": [
@@ -631,7 +631,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Ethereal keyword may take the honours tagged Ethereal"
               },
               {
                 "actionable": true,
@@ -649,8 +650,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Ethereal keyword may take the honours tagged Ethereal"
+            "failState": "pass"
           },
           "crusadeTagPathfinderTeam": {
             "actions": [
@@ -680,7 +680,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Pathfinder Team keyword may take the honours tagged Pathfinder Team"
               },
               {
                 "actionable": true,
@@ -698,8 +699,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Pathfinder Team keyword may take the honours tagged Pathfinder Team"
+            "failState": "pass"
           },
           "crusadeTagStrikeTeam": {
             "actions": [
@@ -729,7 +729,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Strike Team keyword may take the honours tagged Strike Team"
               },
               {
                 "actionable": true,
@@ -747,8 +748,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Strike Team keyword may take the honours tagged Strike Team"
+            "failState": "pass"
           },
           "crusadeTagBreacherTeam": {
             "actions": [
@@ -778,7 +778,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Breacher Team keyword may take the honours tagged Breacher Team"
               },
               {
                 "actionable": true,
@@ -796,8 +797,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Breacher Team keyword may take the honours tagged Breacher Team"
+            "failState": "pass"
           },
           "crusadeTagKroot": {
             "actions": [
@@ -827,7 +827,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with the Kroot keyword may take the honours tagged Kroot"
               },
               {
                 "actionable": true,
@@ -845,8 +846,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with the Kroot keyword may take the honours tagged Kroot"
+            "failState": "pass"
           },
           "allowKrootStrain": {
             "actions": [
@@ -876,7 +876,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Strains: a KROOT unit may take a Strain instead of another Battle Trait"
               },
               {
                 "actionable": true,
@@ -894,8 +895,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Strains: a KROOT unit may take a Strain instead of another Battle Trait"
+            "failState": "pass"
           }
         }
       },
@@ -20930,13 +20930,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         }
       },
@@ -23545,7 +23545,8 @@
                     "value"
                   ]
                 ],
-                "value": 20
+                "value": 20,
+                "note": "Bodyguard: at a Starting Strength of 20, up to two (different) Leader units may be attached"
               }
             ],
             "actions": [
@@ -23564,8 +23565,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Bodyguard: at a Starting Strength of 20, up to two (different) Leader units may be attached"
+            "failState": "pass"
           }
         },
         "stats": {

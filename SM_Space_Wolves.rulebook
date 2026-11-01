@@ -143,12 +143,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowEldersWisdom": {
             "actions": [
@@ -178,12 +178,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowVoidSailor": {
             "actions": [
@@ -213,12 +213,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowRedAxe": {
             "actions": [
@@ -248,12 +248,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowBeastSlayer": {
             "actions": [
@@ -283,12 +283,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowMurkStalker": {
             "actions": [
@@ -318,12 +318,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowFireEye": {
             "actions": [
@@ -353,12 +353,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowBlackHowl": {
             "actions": [
@@ -388,12 +388,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowScarStruck": {
             "actions": [
@@ -423,7 +423,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -440,8 +441,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowSavageOrator": {
             "actions": [
@@ -471,7 +471,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -489,8 +490,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowDeathCheat": {
             "actions": [
@@ -520,7 +520,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -538,8 +539,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowStormSpeaker": {
             "actions": [
@@ -569,7 +569,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -587,8 +588,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Deeds of Making: after an Oathsworn Campaign, spend Honour points on a saga for a CHARACTER (one per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "crusadeShowLoneWolf": {
             "actions": [
@@ -619,7 +619,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -637,8 +638,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "loneWolf": {
             "actions": [
@@ -724,12 +724,12 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "Lone Wolf: Lone Operative instead of Leader, Oath of Vengeance, Lone Wolf Battle Scars"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Lone Wolf: Lone Operative instead of Leader, Oath of Vengeance, Lone Wolf Battle Scars"
+            "failState": "pass"
           },
           "A Lone Wolf cannot survive a fourth Lone Wolf Battle Scar.": {
             "evals": [

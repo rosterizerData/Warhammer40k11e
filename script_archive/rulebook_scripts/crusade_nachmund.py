@@ -29,7 +29,7 @@ U["allowNachmundTraits"] = r
 r = json.loads(json.dumps(Ch["allowArmageddonRelics"])); r["actions"][0]["value"] = "Nachmund Relic"; r["evals"][0]["paths"] = [["{roster}", "tracked", "Nachmund Gauntlet"]]
 Ch["allowNachmundRelics"] = r
 r = json.loads(json.dumps(Ch["allowMightyChampion"])); r["evals"][0]["paths"] = [["{roster}", "tracked", "Nachmund Gauntlet"]]
-r["note"] = "Crusade: Nachmund Gauntlet — the Campaign Master gives each named character one Mighty Champion ability"
+r = L.with_note(r, "Crusade: Nachmund Gauntlet — the Campaign Master gives each named character one Mighty Champion ability")
 Ch["allowMightyChampionNachmund"] = r
 # traits and relics
 n_tr = n_rel = n_ch = 0

@@ -2780,12 +2780,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {
@@ -2965,12 +2965,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {
@@ -3152,12 +3152,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         },
         "stats": {

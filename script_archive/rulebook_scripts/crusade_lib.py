@@ -28,7 +28,7 @@ NOT_NARR = {"actionable": True, "not": True, "operator": "AND", "paths": [["{ros
 def narrative_check(legal_evals, *, note=None):
     """an error rule that only bites in Narrative play: passes when Play is not Narrative OR the legal condition holds
     (stored stat values survive a switch back to Matched play, so unguarded validations would fire there)"""
-    return {"evals": [NOT_NARR] + list(legal_evals), "evaluate": "OR", "failState": "error", **({"note": note} if note else {})}
+    return with_note({"evals": [NOT_NARR] + list(legal_evals), "evaluate": "OR", "failState": "error"}, note)
 
 
 # ───────────────────────── books ─────────────────────────
@@ -168,8 +168,17 @@ def rule(actions=None, evals=None, *, fail="pass", evaluate="AND", order=None, n
         del r["actions"]
     if order is not None:
         r["order"] = order
+    return with_note(r, note)
+
+
+def with_note(r, note):
+    """a rule object takes no note (Rz's RuleFormat is closed); it goes on the first eval or action, which take one"""
     if note:
-        r["note"] = note
+        for i, t in enumerate(r.get("evals") or r.get("actions") or []):
+            if "note" not in t:
+                key = "evals" if r.get("evals") else "actions"
+                r[key] = list(r[key]); r[key][i] = {**t, "note": note}
+                break
     return r
 
 

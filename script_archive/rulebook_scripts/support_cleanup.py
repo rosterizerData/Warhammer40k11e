@@ -23,15 +23,15 @@ for p in sorted(glob.glob(str(RZ / "*.rulebook"))):
                 continue
             if (b, k) == ("T'au_Empire", "Unit§Kroot Carnivores"):
                 del rules[rk]
-                rules["Two Leaders at 20 models"] = {"evals": [{"actionable": True, "not": False, "operator": "AND", "paths": [["{self}", "stats", "Models", "value"]], "value": 20}],
-                    "actions": [{"actionType": "set", "iterations": 1, "paths": [["{self}", "stats", "Leader", "max"]], "value": 2}], "evaluate": "AND", "failState": "pass",
-                    "note": "Bodyguard: at a Starting Strength of 20, up to two (different) Leader units may be attached"}
+                rules["Two Leaders at 20 models"] = {"evals": [{"actionable": True, "not": False, "operator": "AND", "paths": [["{self}", "stats", "Models", "value"]], "value": 20,
+                    "note": "Bodyguard: at a Starting Strength of 20, up to two (different) Leader units may be attached"}],
+                    "actions": [{"actionType": "set", "iterations": 1, "paths": [["{self}", "stats", "Leader", "max"]], "value": 2}], "evaluate": "AND", "failState": "pass"}
                 dirty = True; continue
             if (b, k) == ("Space_Marines", "Character§Cato Sicarius"):
                 del rules[rk]
-                rules["Support when Marneus Calgar is in the army"] = {"evals": [{"actionable": True, "min": 1, "not": False, "operator": "AND", "paths": [["{roster}", "tally", "Marneus Calgar"]]}],
-                    "actions": [{"actionType": "set", "iterations": 1, "paths": [["{parent}", "stats", "Leader", "max"]], "value": 2}], "evaluate": "AND", "failState": "pass",
-                    "note": "Captain of the Honour Guard: his Leader ability becomes Support if the army includes Marneus Calgar"}
+                rules["Support when Marneus Calgar is in the army"] = {"evals": [{"actionable": True, "min": 1, "not": False, "operator": "AND", "paths": [["{roster}", "tally", "Marneus Calgar"]],
+                    "note": "Captain of the Honour Guard: his Leader ability becomes Support if the army includes Marneus Calgar"}],
+                    "actions": [{"actionType": "set", "iterations": 1, "paths": [["{parent}", "stats", "Leader", "max"]], "value": 2}], "evaluate": "AND", "failState": "pass"}
                 dirty = True; continue
             del rules[rk]; removed.append((b, k, rk)); dirty = True
         if "rules" in v and not v["rules"]:

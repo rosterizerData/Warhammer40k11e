@@ -47,7 +47,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -65,8 +66,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPenitent": {
             "actions": [
@@ -96,7 +96,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -114,8 +115,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeNotWalker": {
             "actions": [
@@ -145,7 +145,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -163,8 +164,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           }
         }
       },
@@ -384,7 +384,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -402,8 +403,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowTrial": {
             "actions": [
@@ -434,7 +434,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -452,8 +453,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowSaintPoints": {
             "actions": [
@@ -484,7 +484,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -502,8 +503,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowMartyrPoints": {
             "actions": [
@@ -534,7 +534,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -552,8 +553,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "saintPotentiaKeyword": {
             "actions": [
@@ -653,7 +653,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "five Saintly Rewards: the SAINT POTENTIA keyword becomes LIVING SAINT"
               },
               {
                 "actionable": true,
@@ -685,8 +686,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 5,
-            "note": "five Saintly Rewards: the SAINT POTENTIA keyword becomes LIVING SAINT"
+            "order": 5
           },
           "allowSaintlyReward": {
             "actions": [
@@ -716,7 +716,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Saintly Rewards: the Battle Honour gained when the Saint Potentia completes the matching Trial (10 Saint points)"
               },
               {
                 "actionable": true,
@@ -734,8 +735,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Saintly Rewards: the Battle Honour gained when the Saint Potentia completes the matching Trial (10 Saint points)"
+            "failState": "pass"
           }
         }
       },
@@ -13479,13 +13479,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Boundless Faith in your Crusade force.": {
             "evals": [

@@ -95,7 +95,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Archeotech Treasures: assembled with the Assemble Archeotech Requisition and added to a TECH-PRIEST's collection; each TECH-PRIEST fields up to one archeotech weapon, one force field and one techno-arcana"
               },
               {
                 "actionable": true,
@@ -127,8 +128,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Archeotech Treasures: assembled with the Assemble Archeotech Requisition and added to a TECH-PRIEST's collection; each TECH-PRIEST fields up to one archeotech weapon, one force field and one techno-arcana"
+            "failState": "pass"
           },
           "One archeotech weapon per Tech-Priest.": {
             "evals": [
@@ -11427,13 +11427,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         }
       },
@@ -16000,13 +16000,13 @@
                     "traits"
                   ]
                 ],
-                "value": "Ranged Weapon§Archeotech—Digital Cannon"
+                "value": "Ranged Weapon§Archeotech—Digital Cannon",
+                "note": "the archeotech weapon profile joins the bearer's weapons"
               }
             ],
             "evals": [],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the archeotech weapon profile joins the bearer's weapons"
+            "failState": "pass"
           }
         }
       },
@@ -16032,13 +16032,13 @@
                     "traits"
                   ]
                 ],
-                "value": "Ranged Weapon§Archeotech—Electro-fire Implants"
+                "value": "Ranged Weapon§Archeotech—Electro-fire Implants",
+                "note": "the archeotech weapon profile joins the bearer's weapons"
               }
             ],
             "evals": [],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the archeotech weapon profile joins the bearer's weapons"
+            "failState": "pass"
           }
         }
       },
@@ -16064,13 +16064,13 @@
                     "traits"
                   ]
                 ],
-                "value": "Ranged Weapon§Archeotech—Neural Jammer"
+                "value": "Ranged Weapon§Archeotech—Neural Jammer",
+                "note": "the archeotech weapon profile joins the bearer's weapons"
               }
             ],
             "evals": [],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the archeotech weapon profile joins the bearer's weapons"
+            "failState": "pass"
           }
         }
       },
@@ -16096,13 +16096,13 @@
                     "traits"
                   ]
                 ],
-                "value": "Ranged Weapon§Archeotech—Nanoshard Projector"
+                "value": "Ranged Weapon§Archeotech—Nanoshard Projector",
+                "note": "the archeotech weapon profile joins the bearer's weapons"
               }
             ],
             "evals": [],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the archeotech weapon profile joins the bearer's weapons"
+            "failState": "pass"
           }
         }
       },
@@ -16128,13 +16128,13 @@
                     "traits"
                   ]
                 ],
-                "value": "Ranged Weapon§Archeotech—Arc Annulus"
+                "value": "Ranged Weapon§Archeotech—Arc Annulus",
+                "note": "the archeotech weapon profile joins the bearer's weapons"
               }
             ],
             "evals": [],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the archeotech weapon profile joins the bearer's weapons"
+            "failState": "pass"
           }
         }
       },
@@ -16160,13 +16160,13 @@
                     "traits"
                   ]
                 ],
-                "value": "Ranged Weapon§Archeotech—Electro-fused Vambraces"
+                "value": "Ranged Weapon§Archeotech—Electro-fused Vambraces",
+                "note": "the archeotech weapon profile joins the bearer's weapons"
               }
             ],
             "evals": [],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "the archeotech weapon profile joins the bearer's weapons"
+            "failState": "pass"
           }
         }
       },

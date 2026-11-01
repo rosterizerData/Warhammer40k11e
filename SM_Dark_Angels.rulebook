@@ -378,7 +378,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -396,8 +397,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagRavenwing": {
             "actions": [
@@ -427,7 +427,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -445,8 +446,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagTerminator": {
             "actions": [
@@ -476,7 +476,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -494,8 +495,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           }
         }
       },
@@ -529,7 +529,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -561,8 +562,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowMasteroftheRavenwing": {
             "actions": [
@@ -592,7 +592,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -610,8 +611,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowKeeperoftheUnseenRitual": {
             "actions": [
@@ -641,7 +641,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
               },
               {
                 "actionable": true,
@@ -659,8 +660,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "allowMasterofWatchers": {
             "actions": [
@@ -690,12 +690,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Inner Circle Advancement: after an Oathsworn Campaign, spend Honour points to promote a CHARACTER (one such honour per CHARACTER, each unique)"
+            "failState": "pass"
           },
           "innerCircleBelial": {
             "actions": [
@@ -724,7 +724,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Belial automatically holds the Master of the Deathwing honour (early, so the roster's one-holder check sees it)"
               },
               {
                 "actionable": true,
@@ -741,8 +742,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Belial automatically holds the Master of the Deathwing honour (early, so the roster's one-holder check sees it)"
+            "order": 1
           },
           "innerCircleSammael": {
             "actions": [
@@ -771,7 +771,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Sammael automatically holds the Master of the Ravenwing honour (early, so the roster's one-holder check sees it)"
               },
               {
                 "actionable": true,
@@ -788,8 +789,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Sammael automatically holds the Master of the Ravenwing honour (early, so the roster's one-holder check sees it)"
+            "order": 1
           },
           "innerCircleLazarus": {
             "actions": [
@@ -818,7 +818,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Lazarus automatically holds the Keeper of the Unseen Ritual honour (early, so the roster's one-holder check sees it)"
               },
               {
                 "actionable": true,
@@ -835,8 +836,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 1,
-            "note": "Lazarus automatically holds the Keeper of the Unseen Ritual honour (early, so the roster's one-holder check sees it)"
+            "order": 1
           }
         }
       }

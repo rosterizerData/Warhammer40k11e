@@ -154,7 +154,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Boons of Khorne: WORLD EATERS CHARACTER models (not DAEMON PRINCES) may take a Boon of Khorne instead of another Battle Honour; a duplicate D33 roll means Spawndom"
               },
               {
                 "actionable": true,
@@ -172,8 +173,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Boons of Khorne: WORLD EATERS CHARACTER models (not DAEMON PRINCES) may take a Boon of Khorne instead of another Battle Honour; a duplicate D33 roll means Spawndom"
+            "failState": "pass"
           },
           "No model can have more than three Boons of Khorne.": {
             "evals": [
@@ -388,7 +388,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -406,8 +407,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagJakhals": {
             "actions": [
@@ -437,7 +437,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -455,8 +456,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPossessed": {
             "actions": [
@@ -486,7 +486,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -504,8 +505,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeShowSkullPoints": {
             "actions": [
@@ -536,7 +536,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -554,8 +555,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowLegendarySkullPoints": {
             "actions": [
@@ -586,7 +586,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -604,8 +605,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeShowJudgementBonus": {
             "actions": [
@@ -636,7 +636,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -654,8 +655,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "judgementBonus": {
             "actions": [
@@ -696,7 +696,8 @@
                 "equation": {
                   "operator": "T/O",
                   "value": 3
-                }
+                },
+                "note": "Judgement roll bonus: +1 per 3 Skull points (rounded down) +1 per Legendary Skull point"
               },
               {
                 "actionable": true,
@@ -737,8 +738,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 2,
-            "note": "Judgement roll bonus: +1 per 3 Skull points (rounded down) +1 per Legendary Skull point"
+            "order": 2
           },
           "allowGreaterRewardofKhorne": {
             "actions": [
@@ -768,7 +768,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Greater Rewards of Khorne: gained on a Mighty Offering (Judgement roll 8+); unique in the Crusade force"
               },
               {
                 "actionable": true,
@@ -786,8 +787,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Greater Rewards of Khorne: gained on a Mighty Offering (Judgement roll 8+); unique in the Crusade force"
+            "failState": "pass"
           },
           "noCrusadeXpBloodLegions": {
             "actions": [
@@ -831,7 +831,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: BLOOD LEGIONS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
               },
               {
                 "actionable": true,
@@ -849,8 +850,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: BLOOD LEGIONS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -5665,13 +5665,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Death to Cowards in your Crusade force.": {
             "evals": [

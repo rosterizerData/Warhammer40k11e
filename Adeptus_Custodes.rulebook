@@ -2523,13 +2523,13 @@
                     "value"
                   ]
                 ],
-                "value": "✓"
+                "value": "✓",
+                "note": "an active Persistent Endeavour Reward adds 1 to the Crusade army's Crusade points"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 2,
-            "note": "an active Persistent Endeavour Reward adds 1 to the Crusade army's Crusade points"
+            "order": 2
           },
           "completed": {
             "actions": [
@@ -3498,7 +3498,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -3516,8 +3517,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -12271,7 +12271,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Aquilan Shield"
+                "value": "Aquilan Shield",
+                "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
               },
               {
                 "actionType": "remove",
@@ -12329,8 +12330,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
+            "order": 10
           }
         }
       },
@@ -12494,7 +12494,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Aquilan Shield"
+                "value": "Aquilan Shield",
+                "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
               },
               {
                 "actionType": "remove",
@@ -12552,8 +12553,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
+            "order": 10
           }
         }
       },
@@ -12632,7 +12632,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Aquilan Shield"
+                "value": "Aquilan Shield",
+                "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
               },
               {
                 "actionType": "remove",
@@ -12690,8 +12691,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
+            "order": 10
           }
         }
       },
@@ -12770,7 +12770,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Aquilan Shield"
+                "value": "Aquilan Shield",
+                "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
               },
               {
                 "actionType": "remove",
@@ -12828,8 +12829,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
+            "order": 10
           }
         }
       },
@@ -12908,7 +12908,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Aquilan Shield"
+                "value": "Aquilan Shield",
+                "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
               },
               {
                 "actionType": "remove",
@@ -12966,8 +12967,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
+            "order": 10
           }
         }
       },
@@ -13153,7 +13153,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Dread Host"
+                "value": "Dread Host",
+                "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
               },
               {
                 "actionType": "remove",
@@ -13211,8 +13212,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "MFM: UNIQUE: SHIELD HOST — one Shield Host detachment per army"
+            "order": 10
           }
         }
       },

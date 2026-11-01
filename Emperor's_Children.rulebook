@@ -154,7 +154,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Boons of Slaanesh: EMPEROR’S CHILDREN CHARACTER models (not DAEMON PRINCES) may take a Boon of Slaanesh instead of another Battle Honour; a duplicate D33 roll means Spawndom"
               },
               {
                 "actionable": true,
@@ -186,8 +187,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Boons of Slaanesh: EMPEROR’S CHILDREN CHARACTER models (not DAEMON PRINCES) may take a Boon of Slaanesh instead of another Battle Honour; a duplicate D33 roll means Spawndom"
+            "failState": "pass"
           },
           "No model can have more than three Boons of Slaanesh.": {
             "evals": [
@@ -237,7 +237,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -255,8 +256,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -342,7 +342,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -360,8 +361,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagNoiseMarines": {
             "actions": [
@@ -391,7 +391,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -409,8 +410,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "noCrusadeXpLegionOfExcess": {
             "actions": [
@@ -454,7 +454,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: LEGIONS OF EXCESS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
               },
               {
                 "actionable": true,
@@ -472,8 +473,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: LEGIONS OF EXCESS units never gain Experience points or Battle Honours and automatically pass Out of Action tests"
+            "failState": "pass"
           }
         }
       },
@@ -1106,7 +1106,8 @@
                     "Personal Elixir equipped"
                   ]
                 ],
-                "min": 0
+                "min": 0,
+                "note": "+1 Crusade point per two elixirs equipped (rounding up)"
               },
               {
                 "actionable": true,
@@ -1149,8 +1150,7 @@
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 3,
-            "note": "+1 Crusade point per two elixirs equipped (rounding up)"
+            "order": 3
           }
         }
       }
@@ -6273,13 +6273,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

@@ -1653,7 +1653,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1671,8 +1672,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagTacticus": {
             "actions": [
@@ -1702,7 +1702,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1720,8 +1721,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           }
         },
         "stats": {}
@@ -5943,7 +5943,8 @@
                     "tally",
                     "Marneus Calgar"
                   ]
-                ]
+                ],
+                "note": "Captain of the Honour Guard: his Leader ability becomes Support if the army includes Marneus Calgar"
               }
             ],
             "actions": [
@@ -5962,8 +5963,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Captain of the Honour Guard: his Leader ability becomes Support if the army includes Marneus Calgar"
+            "failState": "pass"
           }
         },
         "stats": {

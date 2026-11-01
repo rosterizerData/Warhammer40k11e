@@ -47,7 +47,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -65,8 +66,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeNotVenerableDreadnought": {
             "actions": [
@@ -96,7 +96,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
               },
               {
                 "actionable": true,
@@ -114,8 +115,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword cannot take the Battle Honours tagged not-this"
+            "failState": "pass"
           }
         }
       },
@@ -257,12 +257,12 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Gifts of the Prescient: bought with Purgation points after a Chaos Incursion ends; each is unique and needs a minimum rank"
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Gifts of the Prescient: bought with Purgation points after a Chaos Incursion ends; each is unique and needs a minimum rank"
+            "failState": "pass"
           },
           "Gifts of the Prescient: one at Battle-ready or Blooded.": {
             "evals": [
@@ -9922,13 +9922,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           },
           "Only one Fate-woven Knot in your Crusade force.": {
             "evals": [

@@ -78,7 +78,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -96,8 +97,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeTagPathoftheSeer": {
             "actions": [
@@ -127,7 +127,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: a unit on the Path of the Seer may take that Path's Battle Traits"
               },
               {
                 "actionable": true,
@@ -145,8 +146,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: a unit on the Path of the Seer may take that Path's Battle Traits"
+            "failState": "pass"
           },
           "crusadeTagPathofCommand": {
             "actions": [
@@ -176,7 +176,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: a unit on the Path of Command may take that Path's Battle Traits"
               },
               {
                 "actionable": true,
@@ -194,8 +195,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: a unit on the Path of Command may take that Path's Battle Traits"
+            "failState": "pass"
           },
           "crusadeTagPathoftheWarrior": {
             "actions": [
@@ -225,7 +225,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: a unit on the Path of the Warrior may take that Path's Battle Traits"
               },
               {
                 "actionable": true,
@@ -243,8 +244,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: a unit on the Path of the Warrior may take that Path's Battle Traits"
+            "failState": "pass"
           },
           "allowAeldariPathTrait": {
             "actions": [
@@ -274,7 +274,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "The Aeldari Paths: a unit with a Path keyword (gained through Guiding Fate) may take that Path's Battle Traits instead of others"
               },
               {
                 "actionable": true,
@@ -292,8 +293,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "The Aeldari Paths: a unit with a Path keyword (gained through Guiding Fate) may take that Path's Battle Traits instead of others"
+            "failState": "pass"
           }
         }
       },
@@ -1371,7 +1371,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1389,8 +1390,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagDireAvengers": {
             "actions": [
@@ -1420,7 +1420,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1438,8 +1439,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagFireDragons": {
             "actions": [
@@ -1469,7 +1469,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1487,8 +1488,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagGuardians": {
             "actions": [
@@ -1518,7 +1518,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1536,8 +1537,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagHaemonculusCovens": {
             "actions": [
@@ -1567,7 +1567,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1585,8 +1586,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagHandoftheArchon": {
             "actions": [
@@ -1616,7 +1616,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1634,8 +1635,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagHowlingBanshees": {
             "actions": [
@@ -1665,7 +1665,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1683,8 +1684,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagKabal": {
             "actions": [
@@ -1714,7 +1714,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1732,8 +1733,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagKabaliteWarriors": {
             "actions": [
@@ -1763,7 +1763,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1781,8 +1782,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagPsyker": {
             "actions": [
@@ -1812,7 +1812,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1830,8 +1831,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagShiningSpears": {
             "actions": [
@@ -1861,7 +1861,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1879,8 +1880,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagStrikingScorpions": {
             "actions": [
@@ -1910,7 +1910,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1928,8 +1929,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagSwoopingHawks": {
             "actions": [
@@ -1959,7 +1959,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -1977,8 +1978,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagWarpSpiders": {
             "actions": [
@@ -2008,7 +2008,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -2026,8 +2027,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagWracks": {
             "actions": [
@@ -2057,7 +2057,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -2075,8 +2076,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagWychCult": {
             "actions": [
@@ -2106,7 +2106,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -2124,8 +2125,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeTagWyches": {
             "actions": [
@@ -2155,7 +2155,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
               },
               {
                 "actionable": true,
@@ -2173,8 +2174,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: units with this keyword may take the Battle Honours tagged with it"
+            "failState": "pass"
           },
           "crusadeShowPath": {
             "actions": [
@@ -2205,7 +2205,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: shown in Narrative play"
               },
               {
                 "actionable": true,
@@ -2223,8 +2224,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: shown in Narrative play"
+            "failState": "pass"
           },
           "crusadeTagPathoftheSeer": {
             "actions": [
@@ -2254,7 +2254,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: a unit on the Path of the Seer may take that Path's Battle Traits"
               },
               {
                 "actionable": true,
@@ -2272,8 +2273,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: a unit on the Path of the Seer may take that Path's Battle Traits"
+            "failState": "pass"
           },
           "crusadeTagPathofCommand": {
             "actions": [
@@ -2303,7 +2303,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: a unit on the Path of Command may take that Path's Battle Traits"
               },
               {
                 "actionable": true,
@@ -2321,8 +2322,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: a unit on the Path of Command may take that Path's Battle Traits"
+            "failState": "pass"
           },
           "crusadeTagPathoftheWarrior": {
             "actions": [
@@ -2352,7 +2352,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: a unit on the Path of the Warrior may take that Path's Battle Traits"
               },
               {
                 "actionable": true,
@@ -2370,8 +2371,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "Crusade: a unit on the Path of the Warrior may take that Path's Battle Traits"
+            "failState": "pass"
           },
           "allowAeldariPathTrait": {
             "actions": [
@@ -2401,7 +2401,8 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "The Aeldari Paths: a unit with a Path keyword (gained through Guiding Fate) may take that Path's Battle Traits instead of others"
               },
               {
                 "actionable": true,
@@ -2419,8 +2420,7 @@
               }
             ],
             "evaluate": "AND",
-            "failState": "pass",
-            "note": "The Aeldari Paths: a unit with a Path keyword (gained through Guiding Fate) may take that Path's Battle Traits instead of others"
+            "failState": "pass"
           }
         },
         "stats": {
@@ -5826,12 +5826,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         }
       },
@@ -6022,12 +6022,12 @@
                     "tally",
                     "Enhancement"
                   ]
-                ]
+                ],
+                "note": "this Epic Hero may take only the enhancement(s) written for it"
               }
             ],
             "evaluate": "AND",
-            "failState": "error",
-            "note": "this Epic Hero may take only the enhancement(s) written for it"
+            "failState": "error"
           }
         }
       },
@@ -7456,7 +7456,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Fateful Performance"
+                "value": "Fateful Performance",
+                "note": "codex: this detachment has the ACROBATIC tag and cannot be taken with another ACROBATIC detachment"
               },
               {
                 "actionType": "remove",
@@ -7488,8 +7489,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "codex: this detachment has the ACROBATIC tag and cannot be taken with another ACROBATIC detachment"
+            "order": 10
           }
         },
         "stats": {
@@ -7953,7 +7953,8 @@
                     "ranks"
                   ]
                 ],
-                "value": "Fateful Performance"
+                "value": "Fateful Performance",
+                "note": "codex: this detachment has the ACROBATIC tag and cannot be taken with another ACROBATIC detachment"
               },
               {
                 "actionType": "remove",
@@ -7985,8 +7986,7 @@
             "evals": [],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 10,
-            "note": "codex: this detachment has the ACROBATIC tag and cannot be taken with another ACROBATIC detachment"
+            "order": 10
           }
         },
         "text": "**BOONS OF THE BROOD**\n\nWeapons equipped by **HARLEQUINS MOUNTED** and **HARLEQUINS VEHICLE** models from your army have the **[SUSTAINED HITS 1]** ability.\n\nEach time a **HARLEQUINS** unit from your army disembarks from a **TRANSPORT**, until the end of the turn, that unit’s weapons have the **[SUSTAINED HITS 1]** ability.",
@@ -26574,13 +26574,13 @@
                     "value"
                   ]
                 ],
-                "value": "Narrative"
+                "value": "Narrative",
+                "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
               }
             ],
             "evaluate": "AND",
             "failState": "pass",
-            "order": 0,
-            "note": "Crusade: adds the faction's Crusade tracker in Narrative play (early order so the tracker's own rules still run)"
+            "order": 0
           }
         },
         "stats": {

@@ -98,11 +98,11 @@ def kw_eval(tag, book):
     return {'actionable': True, 'contains': True, 'not': False, 'operator': 'AND', 'paths': [['{self}', 'keywords', 'Faction' if tag.startswith('Faction: ') else 'Keywords']], 'value': tag.replace('Faction: ', '')}
 NARR = {'actionable': True, 'not': False, 'operator': 'AND', 'paths': [['{roster}', 'stats', 'Play', 'value']], 'value': 'Narrative'}
 def grant_rule(tag, book):
-    return {'actions': [{'actionType': 'add', 'iterations': 1, 'paths': [['{self}', 'constraints', 'any']], 'value': tag}], 'evals': [NARR, kw_eval(tag, book)], 'evaluate': 'AND', 'failState': 'pass',
-            'note': 'Crusade: units with this keyword may take the Battle Honours tagged with it'}
+    return {'actions': [{'actionType': 'add', 'iterations': 1, 'paths': [['{self}', 'constraints', 'any']], 'value': tag}], 'evals': [{**NARR, 'note': 'Crusade: units with this keyword may take the Battle Honours tagged with it'}, kw_eval(tag, book)],
+            'evaluate': 'AND', 'failState': 'pass'}
 def block_rule(tag, book):
-    return {'actions': [{'actionType': 'add', 'iterations': 1, 'paths': [['{self}', 'constraints', 'none']], 'value': 'not' + tag.replace(' ', '')}], 'evals': [NARR, kw_eval(tag, book)], 'evaluate': 'AND', 'failState': 'pass',
-            'note': 'Crusade: units with this keyword cannot take the Battle Honours tagged not-this'}
+    return {'actions': [{'actionType': 'add', 'iterations': 1, 'paths': [['{self}', 'constraints', 'none']], 'value': 'not' + tag.replace(' ', '')}], 'evals': [{**NARR, 'note': 'Crusade: units with this keyword cannot take the Battle Honours tagged not-this'}, kw_eval(tag, book)],
+            'evaluate': 'AND', 'failState': 'pass'}
 for book, p in plan.items():
     p['rules'] = {}
     have = set(((books[book]['rulebook'].get('assetTaxonomy') or {}).get('Unit') or {}).get('rules') or {})
@@ -158,9 +158,10 @@ def retrack(rule, cls):
 arm_rules = {'Unit': {'allowArmageddonTraits': retrack(U['allowTyrannicTraits'], 'Armageddon Trait')},
              'Character': {'allowArmageddonRelics': retrack(core['assetTaxonomy']['Character']['rules']['allowTyrannicRelics'], 'Armageddon Relic'),
                            'allowMightyChampion': {'actions': [{'actionType': 'add', 'iterations': 1, 'paths': [['{self}', 'allowed', 'classifications']], 'value': 'Mighty Champion'}],
-                                                   'evals': [{'actionable': True, 'min': 1, 'not': False, 'operator': 'AND', 'paths': [['{roster}', 'tracked', 'Armageddon']]},
+                                                   'evals': [{'actionable': True, 'min': 1, 'not': False, 'operator': 'AND', 'paths': [['{roster}', 'tracked', 'Armageddon']],
+                                                              'note': 'Crusade: Armageddon — the Campaign Master gives each named character one Mighty Champion ability'},
                                                              {'actionable': True, 'contains': True, 'not': False, 'operator': 'AND', 'paths': [['{self}', 'keywords', 'Keywords']], 'value': 'Epic Hero'}],
-                                                   'evaluate': 'AND', 'failState': 'pass', 'note': 'Crusade: Armageddon — the Campaign Master gives each named character one Mighty Champion ability'},
+                                                   'evaluate': 'AND', 'failState': 'pass'},
                            'One Mighty Champion ability per character.': {'evals': [{'actionable': True, 'max': 1, 'not': False, 'operator': 'AND', 'paths': [['{self}', 'tally', 'Mighty Champion']]}], 'evaluate': 'AND', 'failState': 'error'}}}
 print('Armageddon:', Counter(k.split('§')[0] for k in ARM['assets']))
 # report
