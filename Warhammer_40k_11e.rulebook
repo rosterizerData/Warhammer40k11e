@@ -1,15 +1,15 @@
 {
   "name": "40k 11e",
-  "revision": "11.3.0",
+  "revision": "11.3.1",
   "game": "Warhammer 40k 11th Edition",
+  "schemaVersion": "1.0.1",
   "genre": "sci-fi",
   "publisher": "Games Workshop",
   "url": "https://warhammer40000.com/",
   "notes": "This rulebook is provided for the purposes of testing Rosterizer and is not intended for distribution.",
-  "wip": false,
   "isModule": true,
-  "dependencies": [],
   "rulebook": {
+    "guidance": "### Creating Your 40k Roster\n\n1. Adjust overall roster settings at the top 👆\n2. Click the plus within the roster builder pane to add units from the inventory on the right 👉 (or in the slide-up drawer on narrow screens)\n3. Edit units by modifying their statline or individual models.\n   * Model count is often controlled by a single \"Models\" stat.\n   * Simple upgrades can be done using dropdown menus on ranked stats in the unit.\n   * For more complex loadouts requiring single-model adjustments, do one of the following:\n      * Add a new model from the inventory\n      * Split apart a single model, or a stack of models, using the quantity button\n\n      This will create separate models for loadout-editing while maintaining the overall model quantity within the unit.",
     "assetTaxonomy": {
       "Ability": {
         "aspects": {
@@ -194,19 +194,106 @@
         "templateClass": "Battle Honour"
       },
       "Campaign": {
-        "allowed": {
-          "classifications": []
-        },
-        "aspects": {
-          "Describe": true,
-          "Rename": true
-        },
-        "assets": {
-          "traits": [
-            "Campaign Phase§Phase 1",
-            "Campaign Phase§Phase 2",
-            "Campaign Phase§Phase 3"
-          ]
+        "stats": {
+          "Alliance": {
+            "dynamic": true,
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Defenders": {
+                "order": 1
+              },
+              "Invaders": {
+                "order": 2
+              },
+              "Raiders": {
+                "order": 3
+              },
+              "Seekers": {
+                "order": 4
+              },
+              "Protectors": {
+                "order": 5
+              },
+              "Interlopers": {
+                "order": 6
+              },
+              "Gatebreakers": {
+                "order": 7
+              },
+              "Desecrators": {
+                "order": 8
+              },
+              "Marauders": {
+                "order": 9
+              },
+              "Guardians": {
+                "order": 10
+              },
+              "Despoilers": {
+                "order": 11
+              }
+            },
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          },
+          "Battle Tally": {
+            "dynamic": true,
+            "increment": {
+              "value": 1
+            },
+            "statType": "numeric",
+            "value": 0,
+            "visibility": "normal"
+          },
+          "Battles Won": {
+            "dynamic": true,
+            "increment": {
+              "value": 1
+            },
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "normal"
+          },
+          "Mission": {
+            "dynamic": true,
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Tyrannic War": {
+                "order": 1,
+                "tracking": {
+                  "Tyrannic War": 1
+                }
+              },
+              "Pariah Nexus": {
+                "order": 2,
+                "tracking": {
+                  "Pariah Nexus": 1
+                }
+              },
+              "Armageddon": {
+                "order": 3,
+                "tracking": {
+                  "Armageddon": 1
+                }
+              },
+              "Nachmund Gauntlet": {
+                "order": 4,
+                "tracking": {
+                  "Nachmund Gauntlet": 1
+                }
+              }
+            },
+            "statOrder": -1,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          }
         },
         "rules": {
           "noMission": {
@@ -1920,106 +2007,30 @@
             "failState": "pass"
           }
         },
-        "stats": {
-          "Alliance": {
-            "dynamic": true,
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Defenders": {
-                "order": 1
-              },
-              "Invaders": {
-                "order": 2
-              },
-              "Raiders": {
-                "order": 3
-              },
-              "Seekers": {
-                "order": 4
-              },
-              "Protectors": {
-                "order": 5
-              },
-              "Interlopers": {
-                "order": 6
-              },
-              "Gatebreakers": {
-                "order": 7
-              },
-              "Desecrators": {
-                "order": 8
-              },
-              "Marauders": {
-                "order": 9
-              },
-              "Guardians": {
-                "order": 10
-              },
-              "Despoilers": {
-                "order": 11
-              }
-            },
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          },
-          "Battle Tally": {
-            "dynamic": true,
-            "increment": {
-              "value": 1
-            },
-            "statType": "numeric",
-            "value": 0,
-            "visibility": "normal"
-          },
-          "Battles Won": {
-            "dynamic": true,
-            "increment": {
-              "value": 1
-            },
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "normal"
-          },
-          "Mission": {
-            "dynamic": true,
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Tyrannic War": {
-                "order": 1,
-                "tracking": {
-                  "Tyrannic War": 1
-                }
-              },
-              "Pariah Nexus": {
-                "order": 2,
-                "tracking": {
-                  "Pariah Nexus": 1
-                }
-              },
-              "Armageddon": {
-                "order": 3,
-                "tracking": {
-                  "Armageddon": 1
-                }
-              },
-              "Nachmund Gauntlet": {
-                "order": 4,
-                "tracking": {
-                  "Nachmund Gauntlet": 1
-                }
-              }
-            },
-            "statOrder": -1,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          }
+        "assets": {
+          "traits": [
+            "Campaign Phase§Phase 1",
+            "Campaign Phase§Phase 2",
+            "Campaign Phase§Phase 3"
+          ]
+        },
+        "allowed": {
+          "classifications": [],
+          "items": []
+        },
+        "disallowed": {
+          "classifications": [],
+          "items": []
+        },
+        "constraints": {
+          "any": [],
+          "all": [],
+          "none": [],
+          "not": []
+        },
+        "aspects": {
+          "Describe": true,
+          "Rename": true
         }
       },
       "Campaign Badge": {
@@ -3441,11 +3452,615 @@
         "templateClass": "Weapon"
       },
       "Mission Record": {
-        "aspects": {
-          "Describe": true,
-          "Lock Qty": true,
-          "Rename": true,
-          "Visibility": "active"
+        "stats": {
+          "Agenda 1": {
+            "dynamic": true,
+            "label": "Agenda",
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Battlefield Survivors": {
+                "order": 1
+              },
+              "Swarm the Planet": {
+                "order": 2
+              },
+              "Headhunters": {
+                "order": 3
+              },
+              "Monstrous Targets": {
+                "order": 4
+              },
+              "Eradicate the Swarm": {
+                "order": 5
+              },
+              "Critical Objectives": {
+                "order": 6
+              },
+              "Drive Home the Blade": {
+                "order": 7
+              },
+              "Cleanse Infestation": {
+                "order": 8
+              },
+              "Forward Observers": {
+                "order": 9
+              },
+              "Recover Mission Archives": {
+                "order": 10
+              },
+              "Malefic Hunter": {
+                "order": 11
+              },
+              "To the Last": {
+                "order": 12
+              },
+              "Reap a Tally": {
+                "order": 13
+              },
+              "Critical Resources": {
+                "order": 14
+              },
+              "Psychic Beacons": {
+                "order": 15
+              },
+              "Re-establish Communication": {
+                "order": 16
+              },
+              "King Slayer": {
+                "order": 17
+              },
+              "Recover Blackstone Data": {
+                "order": 18
+              },
+              "Central Position": {
+                "order": 19
+              },
+              "First into the Fray": {
+                "order": 20
+              },
+              "Calculated Destruction": {
+                "order": 21
+              },
+              "Hold Steady": {
+                "order": 22
+              },
+              "Assassinate": {
+                "order": 23,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Lines of Defence": {
+                "order": 24,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Warp Rites": {
+                "order": 25,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Cleanse and Purge": {
+                "order": 26,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Sacrificial Defiance": {
+                "order": 27,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Storm Site": {
+                "order": 28,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Recover Assets": {
+                "order": 29,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Stalwart Defence": {
+                "order": 30,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Trophy Hunter": {
+                "order": 31,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Strategic Dominance": {
+                "order": 32,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Supply Lines": {
+                "order": 33,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Linebreaker": {
+                "order": 34,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Outflanking Engagement": {
+                "order": 35,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Raise the Standard": {
+                "order": 36,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Duel of Honour": {
+                "order": 37,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Marked for Extermination": {
+                "order": 38,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Centre Ground": {
+                "order": 39,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Extend Control": {
+                "order": 40,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Deploy Explosives": {
+                "order": 41,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Grim Defiance": {
+                "order": 42,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Empyric Masters": {
+                "order": 43,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Revel in Carnage": {
+                "order": 44,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Guerrilla Fieldcraft": {
+                "order": 45,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Cut Off the Head": {
+                "order": 46,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Drive Deep": {
+                "order": 47,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Search Drop Site": {
+                "order": 48,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Strike and Purge": {
+                "order": 49,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Strategic Dominance (Nachmund)": {
+                "order": 50,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              }
+            },
+            "statOrder": 1,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          },
+          "Agenda 2": {
+            "dynamic": true,
+            "label": "Agenda",
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Battlefield Survivors": {
+                "order": 1
+              },
+              "Swarm the Planet": {
+                "order": 2
+              },
+              "Headhunters": {
+                "order": 3
+              },
+              "Monstrous Targets": {
+                "order": 4
+              },
+              "Eradicate the Swarm": {
+                "order": 5
+              },
+              "Critical Objectives": {
+                "order": 6
+              },
+              "Drive Home the Blade": {
+                "order": 7
+              },
+              "Cleanse Infestation": {
+                "order": 8
+              },
+              "Forward Observers": {
+                "order": 9
+              },
+              "Recover Mission Archives": {
+                "order": 10
+              },
+              "Malefic Hunter": {
+                "order": 11
+              },
+              "To the Last": {
+                "order": 12
+              },
+              "Reap a Tally": {
+                "order": 13
+              },
+              "Critical Resources": {
+                "order": 14
+              },
+              "Psychic Beacons": {
+                "order": 15
+              },
+              "Re-establish Communication": {
+                "order": 16
+              },
+              "King Slayer": {
+                "order": 17
+              },
+              "Recover Blackstone Data": {
+                "order": 18
+              },
+              "Central Position": {
+                "order": 19
+              },
+              "First into the Fray": {
+                "order": 20
+              },
+              "Calculated Destruction": {
+                "order": 21
+              },
+              "Hold Steady": {
+                "order": 22
+              },
+              "Assassinate": {
+                "order": 23,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Lines of Defence": {
+                "order": 24,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Warp Rites": {
+                "order": 25,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Cleanse and Purge": {
+                "order": 26,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Sacrificial Defiance": {
+                "order": 27,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Storm Site": {
+                "order": 28,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Recover Assets": {
+                "order": 29,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Stalwart Defence": {
+                "order": 30,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Trophy Hunter": {
+                "order": 31,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Strategic Dominance": {
+                "order": 32,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Supply Lines": {
+                "order": 33,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Linebreaker": {
+                "order": 34,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Outflanking Engagement": {
+                "order": 35,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Raise the Standard": {
+                "order": 36,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Duel of Honour": {
+                "order": 37,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Marked for Extermination": {
+                "order": 38,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Centre Ground": {
+                "order": 39,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Extend Control": {
+                "order": 40,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Deploy Explosives": {
+                "order": 41,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Grim Defiance": {
+                "order": 42,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Empyric Masters": {
+                "order": 43,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Revel in Carnage": {
+                "order": 44,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Guerrilla Fieldcraft": {
+                "order": 45,
+                "tracking": {
+                  "Armageddon Agenda": 1
+                }
+              },
+              "Cut Off the Head": {
+                "order": 46,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Drive Deep": {
+                "order": 47,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Search Drop Site": {
+                "order": 48,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Strike and Purge": {
+                "order": 49,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              },
+              "Strategic Dominance (Nachmund)": {
+                "order": 50,
+                "tracking": {
+                  "Nachmund Gauntlet Agenda": 1
+                }
+              }
+            },
+            "statOrder": 1,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          },
+          "Battle Size": {
+            "dynamic": true,
+            "increment": {},
+            "ranks": {
+              "-": {
+                "format": "-",
+                "order": 0
+              },
+              "Incursion": {
+                "format": "Incursion",
+                "order": 1,
+                "tracking": {}
+              },
+              "Strike Force": {
+                "format": "Strike Force",
+                "number": 1,
+                "order": 2,
+                "tracking": {}
+              }
+            },
+            "statOrder": 0,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          },
+          "Footing": {
+            "dynamic": true,
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Aggressive": {
+                "order": 1
+              },
+              "Balanced": {
+                "order": 2
+              },
+              "Defensive": {
+                "order": 3
+              }
+            },
+            "statType": "rank",
+            "value": null,
+            "visibility": "normal"
+          },
+          "Opponent": {
+            "dynamic": true,
+            "statOrder": -1,
+            "statType": "term",
+            "value": "",
+            "visibility": "normal"
+          },
+          "Result Pariah": {
+            "dynamic": true,
+            "label": "Result",
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Loss": {
+                "order": 1,
+                "tracking": {
+                  "Campaign Points": 1
+                }
+              },
+              "Draw": {
+                "order": 2,
+                "tracking": {
+                  "Campaign Points": 2
+                }
+              },
+              "Win": {
+                "order": 3,
+                "tracking": {
+                  "Campaign Points": 2
+                }
+              }
+            },
+            "statOrder": 2,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          },
+          "Result tyrannic": {
+            "dynamic": true,
+            "label": "Result",
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Loss": {
+                "order": 1,
+                "tracking": {
+                  "Campaign Points": 1
+                }
+              },
+              "Draw": {
+                "order": 2,
+                "tracking": {
+                  "Campaign Points": 2
+                }
+              },
+              "Win": {
+                "order": 3,
+                "tracking": {
+                  "Campaign Points": 3
+                }
+              }
+            },
+            "statOrder": 2,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          }
         },
         "rules": {
           "nonIncursionWinPariah": {
@@ -3678,615 +4293,25 @@
             "failState": "error"
           }
         },
-        "stats": {
-          "Agenda 1": {
-            "dynamic": true,
-            "label": "Agenda",
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Battlefield Survivors": {
-                "order": 1
-              },
-              "Swarm the Planet": {
-                "order": 2
-              },
-              "Headhunters": {
-                "order": 3
-              },
-              "Monstrous Targets": {
-                "order": 4
-              },
-              "Eradicate the Swarm": {
-                "order": 5
-              },
-              "Critical Objectives": {
-                "order": 6
-              },
-              "Drive Home the Blade": {
-                "order": 7
-              },
-              "Cleanse Infestation": {
-                "order": 8
-              },
-              "Forward Observers": {
-                "order": 9
-              },
-              "Recover Mission Archives": {
-                "order": 10
-              },
-              "Malefic Hunter": {
-                "order": 11
-              },
-              "To the Last": {
-                "order": 12
-              },
-              "Reap a Tally": {
-                "order": 13
-              },
-              "Critical Resources": {
-                "order": 14
-              },
-              "Psychic Beacons": {
-                "order": 15
-              },
-              "Re-establish Communication": {
-                "order": 16
-              },
-              "King Slayer": {
-                "order": 17
-              },
-              "Recover Blackstone Data": {
-                "order": 18
-              },
-              "Central Position": {
-                "order": 19
-              },
-              "First into the Fray": {
-                "order": 20
-              },
-              "Calculated Destruction": {
-                "order": 21
-              },
-              "Hold Steady": {
-                "order": 22
-              },
-              "Assassinate": {
-                "order": 200,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Lines of Defence": {
-                "order": 201,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Warp Rites": {
-                "order": 202,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Cleanse and Purge": {
-                "order": 203,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Sacrificial Defiance": {
-                "order": 204,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Storm Site": {
-                "order": 205,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Recover Assets": {
-                "order": 206,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Stalwart Defence": {
-                "order": 207,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Trophy Hunter": {
-                "order": 208,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Strategic Dominance": {
-                "order": 209,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Supply Lines": {
-                "order": 210,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Linebreaker": {
-                "order": 211,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Outflanking Engagement": {
-                "order": 212,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Raise the Standard": {
-                "order": 213,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Duel of Honour": {
-                "order": 214,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Marked for Extermination": {
-                "order": 215,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Centre Ground": {
-                "order": 216,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Extend Control": {
-                "order": 217,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Deploy Explosives": {
-                "order": 218,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Grim Defiance": {
-                "order": 219,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Empyric Masters": {
-                "order": 220,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Revel in Carnage": {
-                "order": 221,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Guerrilla Fieldcraft": {
-                "order": 222,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Cut Off the Head": {
-                "order": 300,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Drive Deep": {
-                "order": 301,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Search Drop Site": {
-                "order": 302,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Strike and Purge": {
-                "order": 303,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Strategic Dominance (Nachmund)": {
-                "order": 304,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              }
-            },
-            "statOrder": 1,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          },
-          "Agenda 2": {
-            "dynamic": true,
-            "label": "Agenda",
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Battlefield Survivors": {
-                "order": 1
-              },
-              "Swarm the Planet": {
-                "order": 2
-              },
-              "Headhunters": {
-                "order": 3
-              },
-              "Monstrous Targets": {
-                "order": 4
-              },
-              "Eradicate the Swarm": {
-                "order": 5
-              },
-              "Critical Objectives": {
-                "order": 6
-              },
-              "Drive Home the Blade": {
-                "order": 7
-              },
-              "Cleanse Infestation": {
-                "order": 8
-              },
-              "Forward Observers": {
-                "order": 9
-              },
-              "Recover Mission Archives": {
-                "order": 10
-              },
-              "Malefic Hunter": {
-                "order": 11
-              },
-              "To the Last": {
-                "order": 12
-              },
-              "Reap a Tally": {
-                "order": 13
-              },
-              "Critical Resources": {
-                "order": 14
-              },
-              "Psychic Beacons": {
-                "order": 15
-              },
-              "Re-establish Communication": {
-                "order": 16
-              },
-              "King Slayer": {
-                "order": 17
-              },
-              "Recover Blackstone Data": {
-                "order": 18
-              },
-              "Central Position": {
-                "order": 19
-              },
-              "First into the Fray": {
-                "order": 20
-              },
-              "Calculated Destruction": {
-                "order": 21
-              },
-              "Hold Steady": {
-                "order": 22
-              },
-              "Assassinate": {
-                "order": 200,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Lines of Defence": {
-                "order": 201,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Warp Rites": {
-                "order": 202,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Cleanse and Purge": {
-                "order": 203,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Sacrificial Defiance": {
-                "order": 204,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Storm Site": {
-                "order": 205,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Recover Assets": {
-                "order": 206,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Stalwart Defence": {
-                "order": 207,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Trophy Hunter": {
-                "order": 208,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Strategic Dominance": {
-                "order": 209,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Supply Lines": {
-                "order": 210,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Linebreaker": {
-                "order": 211,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Outflanking Engagement": {
-                "order": 212,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Raise the Standard": {
-                "order": 213,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Duel of Honour": {
-                "order": 214,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Marked for Extermination": {
-                "order": 215,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Centre Ground": {
-                "order": 216,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Extend Control": {
-                "order": 217,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Deploy Explosives": {
-                "order": 218,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Grim Defiance": {
-                "order": 219,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Empyric Masters": {
-                "order": 220,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Revel in Carnage": {
-                "order": 221,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Guerrilla Fieldcraft": {
-                "order": 222,
-                "tracking": {
-                  "Armageddon Agenda": 1
-                }
-              },
-              "Cut Off the Head": {
-                "order": 300,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Drive Deep": {
-                "order": 301,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Search Drop Site": {
-                "order": 302,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Strike and Purge": {
-                "order": 303,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              },
-              "Strategic Dominance (Nachmund)": {
-                "order": 304,
-                "tracking": {
-                  "Nachmund Gauntlet Agenda": 1
-                }
-              }
-            },
-            "statOrder": 1,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          },
-          "Battle Size": {
-            "dynamic": true,
-            "increment": {},
-            "ranks": {
-              "-": {
-                "format": "-",
-                "order": 0
-              },
-              "Incursion": {
-                "format": "Incursion",
-                "order": 1,
-                "tracking": {}
-              },
-              "Strike Force": {
-                "format": "Strike Force",
-                "number": 1,
-                "order": 2,
-                "tracking": {}
-              }
-            },
-            "statOrder": 0,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          },
-          "Footing": {
-            "dynamic": true,
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Aggressive": {
-                "order": 1
-              },
-              "Balanced": {
-                "order": 2
-              },
-              "Defensive": {
-                "order": 3
-              }
-            },
-            "statType": "rank",
-            "value": null,
-            "visibility": "normal"
-          },
-          "Opponent": {
-            "dynamic": true,
-            "statOrder": -1,
-            "statType": "term",
-            "value": "",
-            "visibility": "normal"
-          },
-          "Result Pariah": {
-            "dynamic": true,
-            "label": "Result",
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Loss": {
-                "order": 1,
-                "tracking": {
-                  "Campaign Points": 1
-                }
-              },
-              "Draw": {
-                "order": 2,
-                "tracking": {
-                  "Campaign Points": 2
-                }
-              },
-              "Win": {
-                "order": 3,
-                "tracking": {
-                  "Campaign Points": 2
-                }
-              }
-            },
-            "statOrder": 2,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          },
-          "Result tyrannic": {
-            "dynamic": true,
-            "label": "Result",
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Loss": {
-                "order": 1,
-                "tracking": {
-                  "Campaign Points": 1
-                }
-              },
-              "Draw": {
-                "order": 2,
-                "tracking": {
-                  "Campaign Points": 2
-                }
-              },
-              "Win": {
-                "order": 3,
-                "tracking": {
-                  "Campaign Points": 3
-                }
-              }
-            },
-            "statOrder": 2,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          }
+        "allowed": {
+          "classifications": [],
+          "items": []
+        },
+        "disallowed": {
+          "classifications": [],
+          "items": []
+        },
+        "constraints": {
+          "any": [],
+          "all": [],
+          "none": [],
+          "not": []
+        },
+        "aspects": {
+          "Describe": true,
+          "Lock Qty": true,
+          "Rename": true,
+          "Visibility": "active"
         }
       },
       "Mission Reward": {},
@@ -4428,28 +4453,32 @@
         }
       },
       "Order of Battle": {
-        "allowed": {
-          "classifications": [
-            "Unit",
-            "Mission Reward"
-          ],
-          "items": [
-            "Requisition§Increase Supply Limit",
-            "Requisition§Rearm and Resupply"
-          ]
-        },
-        "aspects": {
-          "Group Includes": true
-        },
-        "constraints": {
-          "any": [
-            "forceReward",
-            "unit",
-            "Unaligned Forces"
-          ],
-          "none": [
-            "Legends"
-          ]
+        "stats": {
+          "Blackstone Fragments": {
+            "dynamic": true,
+            "icons": [
+              "ancient-ruins"
+            ],
+            "increment": {
+              "value": 1
+            },
+            "statOrder": 3,
+            "statType": "numeric",
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Supply Limit": {
+            "statType": "numeric",
+            "tracked": true,
+            "value": 1000,
+            "visibility": "normal"
+          },
+          "Supply Used": {
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "normal"
+          }
         },
         "rules": {
           "allowLegends": {
@@ -4625,32 +4654,34 @@
             "failState": "pass"
           }
         },
-        "stats": {
-          "Blackstone Fragments": {
-            "dynamic": true,
-            "icons": [
-              "ancient-ruins"
-            ],
-            "increment": {
-              "value": 1
-            },
-            "statOrder": 3,
-            "statType": "numeric",
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Supply Limit": {
-            "statType": "numeric",
-            "tracked": true,
-            "value": 1000,
-            "visibility": "normal"
-          },
-          "Supply Used": {
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "normal"
-          }
+        "allowed": {
+          "classifications": [
+            "Unit",
+            "Mission Reward"
+          ],
+          "items": [
+            "Requisition§Increase Supply Limit",
+            "Requisition§Rearm and Resupply"
+          ]
+        },
+        "disallowed": {
+          "classifications": [],
+          "items": []
+        },
+        "constraints": {
+          "any": [
+            "forceReward",
+            "unit",
+            "Unaligned Forces"
+          ],
+          "all": [],
+          "none": [
+            "Legends"
+          ],
+          "not": []
+        },
+        "aspects": {
+          "Group Includes": true
         }
       },
       "Pariah Relic": {
@@ -4661,7 +4692,6 @@
       },
       "Pariah Trait": {
         "aspects": {
-          "Group By": "null",
           "Unique": true
         },
         "templateClass": "Battle Honour"
@@ -4739,10 +4769,6 @@
         }
       },
       "Stratagems": {
-        "aspects": {
-          "Order Traits A–Z": true,
-          "Visibility": "active"
-        },
         "assets": {
           "traits": [
             "Stratagem§Heroic Intervention",
@@ -4757,6 +4783,24 @@
             "Stratagem§Counter-offensive",
             "Stratagem§Epic Challenge"
           ]
+        },
+        "allowed": {
+          "classifications": [],
+          "items": []
+        },
+        "disallowed": {
+          "classifications": [],
+          "items": []
+        },
+        "constraints": {
+          "any": [],
+          "all": [],
+          "none": [],
+          "not": []
+        },
+        "aspects": {
+          "Order Traits A–Z": true,
+          "Visibility": "active"
         }
       },
       "Tyrannic Relic": {
@@ -4798,7 +4842,7 @@
           "Group Traits": true,
           "Lock Qty": true,
           "Rename": true,
-          "Type": "conceptual"
+          "Type": "datasheet"
         },
         "constraints": {
           "none": [
@@ -9609,6 +9653,1490 @@
           "Tags": []
         },
         "templateClass": "Battle Honour"
+      },
+      "Roster": {
+        "keywords": {
+          "Tags": [
+            "Any",
+            "noTally"
+          ],
+          "Keywords": []
+        },
+        "stats": {
+          "Allied faction 1": {
+            "label": "Allied Faction",
+            "ranks": {
+              "-": {
+                "order": 0
+              }
+            },
+            "statOrder": 5,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "hidden"
+          },
+          "Allied faction 2": {
+            "label": "Allied Faction",
+            "ranks": {
+              "-": {
+                "order": 0
+              }
+            },
+            "statOrder": 6,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "hidden"
+          },
+          "Ally 1 Points": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "statOrder": 2,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Ally 2 Points": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "statOrder": 3,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Battle Size": {
+            "dynamic": true,
+            "increment": {},
+            "ranks": {
+              "custom": {
+                "order": 0,
+                "tracking": {
+                  "maxDP": 3,
+                  "maxUnits": 3
+                }
+              },
+              "Incursion": {
+                "order": 1,
+                "tracking": {
+                  "maxDP": 2,
+                  "maxPoints": 1000,
+                  "maxUnits": 2,
+                  "maxEnhancements": 2
+                }
+              },
+              "Strike Force": {
+                "order": 2,
+                "tracking": {
+                  "maxDP": 3,
+                  "maxPoints": 2000,
+                  "maxUnits": 3,
+                  "maxEnhancements": 4
+                }
+              },
+              "Onslaught": {
+                "order": 3,
+                "tracking": {
+                  "maxDP": 3,
+                  "maxPoints": 3000,
+                  "maxUnits": 3,
+                  "maxEnhancements": 4
+                }
+              }
+            },
+            "statOrder": 1,
+            "statType": "rank",
+            "value": "Strike Force",
+            "visibility": "normal"
+          },
+          "Blackstone Frg.": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "min": 0,
+            "statOrder": 4,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Campaigns": {
+            "dynamic": true,
+            "group": "Crusade",
+            "groupOrder": 11,
+            "increment": {
+              "value": 1
+            },
+            "min": 1,
+            "statOrder": 4,
+            "statType": "numeric",
+            "value": 1,
+            "visibility": "hidden"
+          },
+          "Character": {
+            "min": 1,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Crusade Pts": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "statOrder": 10,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Detachment": {
+            "dynamic": true,
+            "multiSelect": 0,
+            "statOrder": 4,
+            "statType": "rank",
+            "value": [],
+            "visibility": "always"
+          },
+          "Detachment Points": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "label": "DPs",
+            "max": 3,
+            "statOrder": 2,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "normal"
+          },
+          "Faction": {
+            "dynamic": true,
+            "ranks": {
+              "-": {
+                "order": 0
+              }
+            },
+            "statOrder": 3,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "always"
+          },
+          "Faction Group": {
+            "dynamic": true,
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Imperium": {
+                "order": 1,
+                "term": "Imperium Faction"
+              },
+              "Chaos": {
+                "order": 2,
+                "term": "Chaos Faction"
+              },
+              "Xenos": {
+                "order": 3,
+                "term": "Xenos Faction"
+              }
+            },
+            "statOrder": 2,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "active"
+          },
+          "Legends": {
+            "dynamic": true,
+            "group": "Misc.",
+            "groupOrder": 2,
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "✓": {
+                "order": 1
+              }
+            },
+            "statOrder": 1,
+            "statType": "rank",
+            "value": "-",
+            "visibility": "normal"
+          },
+          "Max Points": {
+            "dynamic": true,
+            "increment": {
+              "value": 500
+            },
+            "min": 0,
+            "statOrder": 1,
+            "statType": "numeric",
+            "value": 500,
+            "visibility": "hidden"
+          },
+          "Mission": {
+            "dynamic": true,
+            "group": "Misc.",
+            "groupOrder": 2,
+            "ranks": {
+              "-": {
+                "order": 0
+              },
+              "Leviathan": {
+                "order": 1
+              }
+            },
+            "statType": "rank",
+            "value": "Leviathan",
+            "visibility": "hidden"
+          },
+          "Play": {
+            "dynamic": true,
+            "group": "Misc.",
+            "groupOrder": 2,
+            "ranks": {
+              "Matched": {
+                "order": 0
+              },
+              "Narrative": {
+                "order": 1
+              }
+            },
+            "statOrder": 2,
+            "statType": "rank",
+            "value": "Matched",
+            "visibility": "normal"
+          },
+          "Points": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "statOrder": 1,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "normal"
+          },
+          "Requisition Pts": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "max": 10,
+            "min": 0,
+            "statOrder": 4,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 5,
+            "visibility": "hidden"
+          },
+          "Enhancements": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "label": "Enhancements",
+            "statOrder": 3,
+            "statType": "numeric",
+            "tracked": true,
+            "value": 0,
+            "visibility": "hidden"
+          },
+          "Enhancement Count": {
+            "group": "Cost",
+            "groupOrder": 0,
+            "label": "Enhancements",
+            "statOrder": 3,
+            "statType": "numeric",
+            "value": 0,
+            "visibility": "normal"
+          }
+        },
+        "rules": {
+          "addBS": {
+            "actions": [
+              {
+                "actionType": "modify",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Blackstone Frg.",
+                    "value"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "assets",
+                  "classification",
+                  "Order of Battle",
+                  "stats",
+                  "Blackstone Fragments",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "addOrderOfBattle&Campaign": {
+            "actions": [
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "traits"
+                  ]
+                ],
+                "value": "Order of Battle"
+              },
+              {
+                "actionType": "add",
+                "iterations": [
+                  "{self}",
+                  "stats",
+                  "Campaigns",
+                  "value"
+                ],
+                "paths": [
+                  [
+                    "{self}",
+                    "traits"
+                  ]
+                ],
+                "value": "Campaign"
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Play",
+                    "value"
+                  ]
+                ],
+                "value": "Narrative"
+              }
+            ],
+            "evaluate": "OR",
+            "failState": "pass",
+            "order": 1
+          },
+          "addRP": {
+            "actions": [
+              {
+                "actionType": "modify",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Requisition Pts",
+                    "value"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "assets",
+                  "classification",
+                  "Campaign",
+                  "stats",
+                  "Battle Tally",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "allowFaction": {
+            "actions": [
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "allowLegends": {
+            "actions": [
+              {
+                "actionType": "remove",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "constraints",
+                    "none"
+                  ]
+                ],
+                "value": "Legends"
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Legends",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "ally1Selected": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Ally 1 Points",
+                    "visibility"
+                  ]
+                ],
+                "value": "normal"
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 1",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 1",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 1",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 1",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 1",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass",
+            "order": 50
+          },
+          "ally2Selected": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Ally 2 Points",
+                    "visibility"
+                  ]
+                ],
+                "value": "normal"
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 2",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 2",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 2",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Order of Battle",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "constraints",
+                    "any"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 2",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 2",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass",
+            "order": 50
+          },
+          "assumeNoDataIfNoFaction": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "text"
+                  ]
+                ],
+                "value": "You’re trying to make a roster from the base 40k rulebook. You (currently) need a faction rulebook in order to create an army list. If you haven’t imported a faction rulebook yet, you can do so from the “Library” tab: <span class=\"mdi mdi-bookshelf\">. Click “Import” <span class=\"font-layer ng-star-inserted\"><i class=\"mdi mdi-folder-outline ng-star-inserted\"></i><i class=\"mdi mdi-arrow-right-thick ng-star-inserted\" style=\"left: -20%; top: 5%; transform: scale(0.5);\"></i></span> and select the desired rulebook."
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Faction",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "hide2ndAllied": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 2",
+                    "visibility"
+                  ]
+                ],
+                "value": "hidden"
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 1",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              },
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 2",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "preventDuplicateAllies": {
+            "actions": [
+              {
+                "actionType": "remove",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 2",
+                    "ranks"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Allied faction 1",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 1",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass",
+            "order": 50
+          },
+          "preventDuplicateFactions": {
+            "actions": [
+              {
+                "actionType": "remove",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 1",
+                    "ranks"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "remove",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Allied faction 2",
+                    "ranks"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Faction",
+                  "value"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Faction",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass",
+            "order": 50
+          },
+          "Select your Detachment.": {
+            "evals": [
+              {
+                "actionable": true,
+                "min": 1,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Detachment",
+                    "value"
+                  ]
+                ]
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "warning"
+          },
+          "Select your Warlord.": {
+            "evals": [
+              {
+                "actionable": true,
+                "min": 1,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "tracked",
+                    "Warlord"
+                  ]
+                ]
+              },
+              {
+                "actionable": true,
+                "min": 1,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "tally",
+                    "Character"
+                  ]
+                ]
+              }
+            ],
+            "evaluate": "OR",
+            "failState": "error"
+          },
+          "setCustomMax": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Points",
+                    "max"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "stats",
+                  "Max Points",
+                  "value"
+                ]
+              },
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Max Points",
+                    "visibility"
+                  ]
+                ],
+                "value": "normal"
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Battle Size",
+                    "value"
+                  ]
+                ],
+                "value": "custom"
+              }
+            ],
+            "evaluate": "OR",
+            "failState": "pass",
+            "order": 2
+          },
+          "setMaxes": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Points",
+                    "max"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "tracked",
+                  "maxPoints"
+                ]
+              },
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Detachment Points",
+                    "max"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "tracked",
+                  "maxDP"
+                ]
+              },
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Enhancements",
+                    "max"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "tracked",
+                  "maxEnhancements"
+                ]
+              },
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Enhancement Count",
+                    "max"
+                  ]
+                ],
+                "value": [
+                  "{self}",
+                  "tracked",
+                  "maxEnhancements"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": true,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Battle Size",
+                    "value"
+                  ]
+                ],
+                "value": "custom"
+              }
+            ],
+            "evaluate": "OR",
+            "failState": "pass",
+            "order": 2
+          },
+          "subtractBS": {
+            "actions": [
+              {
+                "actionType": "modify",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Blackstone Frg.",
+                    "value"
+                  ]
+                ],
+                "value": [
+                  "{this}",
+                  "evals",
+                  "0",
+                  "result",
+                  "integer"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "equation": {
+                  "operator": "T*O",
+                  "value": -1
+                },
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "tracked",
+                    "Blackstone"
+                  ]
+                ]
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "subtractRP": {
+            "actions": [
+              {
+                "actionType": "modify",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Requisition Pts",
+                    "value"
+                  ]
+                ],
+                "value": [
+                  "{this}",
+                  "evals",
+                  "0",
+                  "result",
+                  "integer"
+                ]
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "equation": {
+                  "operator": "T*O",
+                  "value": -1
+                },
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "tracked",
+                    "RP"
+                  ]
+                ]
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "useCrusade": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    [
+                      "Crusade Pts",
+                      "Requisition Pts",
+                      "Battle Tally",
+                      "Campaigns"
+                    ],
+                    "visibility"
+                  ]
+                ],
+                "value": "normal"
+              },
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Mission",
+                    "value"
+                  ]
+                ],
+                "value": "-"
+              },
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Mission",
+                    "visibility"
+                  ]
+                ],
+                "value": "hidden"
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Play",
+                    "value"
+                  ]
+                ],
+                "value": "Narrative"
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "usePariahNexus": {
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "traits",
+                    "classification",
+                    "Order of Battle",
+                    "stats",
+                    "Blackstone Fragments",
+                    "visibility"
+                  ]
+                ],
+                "value": "normal"
+              },
+              {
+                "actionType": "add",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "assets",
+                    "classIdentity",
+                    "Unit",
+                    "allowed",
+                    "items"
+                  ]
+                ],
+                "value": "Alliance Upgrade§Might of Antiquity"
+              }
+            ],
+            "evals": [
+              {
+                "actionable": true,
+                "min": 1,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "tracked",
+                    "Pariah Nexus"
+                  ]
+                ]
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass"
+          },
+          "incursionSingle3DPDetachment": {
+            "evals": [
+              {
+                "actionable": true,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Battle Size",
+                    "value"
+                  ]
+                ],
+                "value": "Incursion"
+              },
+              {
+                "actionable": true,
+                "max": 1,
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Detachment",
+                    "value"
+                  ]
+                ]
+              }
+            ],
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Detachment Points",
+                    "max"
+                  ]
+                ],
+                "value": 3
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass",
+            "order": 3
+          },
+          "roundEnhancementCount": {
+            "evals": [
+              {
+                "actionable": true,
+                "equation": {
+                  "operator": "T+O",
+                  "value": 0.5
+                },
+                "not": false,
+                "operator": "AND",
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Enhancements",
+                    "value"
+                  ]
+                ]
+              }
+            ],
+            "actions": [
+              {
+                "actionType": "set",
+                "iterations": 1,
+                "paths": [
+                  [
+                    "{self}",
+                    "stats",
+                    "Enhancement Count",
+                    "value"
+                  ]
+                ],
+                "value": [
+                  "{this}",
+                  "evals",
+                  "0",
+                  "result",
+                  "integer"
+                ]
+              }
+            ],
+            "evaluate": "AND",
+            "failState": "pass",
+            "order": 60
+          }
+        },
+        "meta": {
+          "ysMessage": "If you would like more control and options in assigning your models, try the [ForceOrg](https://steamcommunity.com/sharedfiles/filedetails/?id=3137407072) TTS mod. You can watch a tutorial [here](https://www.youtube.com/watch?v=EP6ysAvqu8I)."
+        },
+        "assets": {
+          "traits": [
+            "Stratagems"
+          ]
+        },
+        "allowed": {
+          "classifications": [
+            "Character",
+            "Infantry/Mounted",
+            "Vehicle",
+            "Unit"
+          ],
+          "items": []
+        },
+        "disallowed": {
+          "classifications": [],
+          "items": []
+        },
+        "constraints": {
+          "any": [
+            "Unaligned Forces"
+          ],
+          "all": [],
+          "none": [
+            "Legends"
+          ],
+          "not": []
+        },
+        "aspects": {
+          "Label": "Army"
+        }
       }
     },
     "assetCatalog": {
@@ -10708,7 +12236,6 @@
           ]
         }
       },
-      "Campaign§Campaign": {},
       "Character§Ambull": {
         "assets": {
           "traits": [
@@ -10928,7 +12455,6 @@
           }
         }
       },
-      "Mission Record§Mission Record": {},
       "Mission Reward§Battle Trait": {
         "keywords": {
           "Tags": [
@@ -11121,7 +12647,6 @@
           }
         }
       },
-      "Order of Battle§Order of Battle": {},
       "Pariah Relic§Armour of the Soulless Sentry": {
         "keywords": {
           "Tags": [
@@ -13988,1522 +15513,6 @@
           }
         }
       },
-      "Roster§Roster": {
-        "allowed": {
-          "classifications": [
-            "Character",
-            "Infantry/Mounted",
-            "Vehicle",
-            "Unit"
-          ]
-        },
-        "aspects": {
-          "Collapse": true,
-          "Describe": true,
-          "Label": "Army",
-          "Lock Qty": true,
-          "Rename": true,
-          "Type": "conceptual",
-          "Unique": true
-        },
-        "assets": {
-          "traits": [
-            "Stratagems§Stratagems"
-          ]
-        },
-        "constraints": {
-          "any": [
-            "Unaligned Forces"
-          ],
-          "none": [
-            "Legends"
-          ]
-        },
-        "keywords": {
-          "Tags": [
-            "Any",
-            "noTally"
-          ]
-        },
-        "meta": {
-          "ysMessage": "If you would like more control and options in assigning your models, try the [ForceOrg](https://steamcommunity.com/sharedfiles/filedetails/?id=3137407072) TTS mod. You can watch a tutorial [here](https://www.youtube.com/watch?v=EP6ysAvqu8I)."
-        },
-        "rules": {
-          "addBS": {
-            "actions": [
-              {
-                "actionType": "modify",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Blackstone Frg.",
-                    "value"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "assets",
-                  "classification",
-                  "Order of Battle",
-                  "stats",
-                  "Blackstone Fragments",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "addOrderOfBattle&Campaign": {
-            "actions": [
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "traits"
-                  ]
-                ],
-                "value": "Order of Battle§Order of Battle"
-              },
-              {
-                "actionType": "add",
-                "iterations": [
-                  "{self}",
-                  "stats",
-                  "Campaigns",
-                  "value"
-                ],
-                "paths": [
-                  [
-                    "{self}",
-                    "traits"
-                  ]
-                ],
-                "value": "Campaign§Campaign"
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Play",
-                    "value"
-                  ]
-                ],
-                "value": "Narrative"
-              }
-            ],
-            "evaluate": "OR",
-            "failState": "pass",
-            "order": 1
-          },
-          "addRP": {
-            "actions": [
-              {
-                "actionType": "modify",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Requisition Pts",
-                    "value"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "assets",
-                  "classification",
-                  "Campaign",
-                  "stats",
-                  "Battle Tally",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "allowFaction": {
-            "actions": [
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "allowLegends": {
-            "actions": [
-              {
-                "actionType": "remove",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "constraints",
-                    "none"
-                  ]
-                ],
-                "value": "Legends"
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{roster}",
-                    "stats",
-                    "Legends",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "ally1Selected": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Ally 1 Points",
-                    "visibility"
-                  ]
-                ],
-                "value": "normal"
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 1",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 1",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 1",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 1",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 1",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 50
-          },
-          "ally2Selected": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Ally 2 Points",
-                    "visibility"
-                  ]
-                ],
-                "value": "normal"
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 2",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 2",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 2",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Order of Battle",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "constraints",
-                    "any"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 2",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 2",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 50
-          },
-          "assumeNoDataIfNoFaction": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "text"
-                  ]
-                ],
-                "value": "You’re trying to make a roster from the base 40k rulebook. You (currently) need a faction rulebook in order to create an army list. If you haven’t imported a faction rulebook yet, you can do so from the “Library” tab: <span class=\"mdi mdi-bookshelf\">. Click “Import” <span class=\"font-layer ng-star-inserted\"><i class=\"mdi mdi-folder-outline ng-star-inserted\"></i><i class=\"mdi mdi-arrow-right-thick ng-star-inserted\" style=\"left: -20%; top: 5%; transform: scale(0.5);\"></i></span> and select the desired rulebook."
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Faction",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "hide2ndAllied": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 2",
-                    "visibility"
-                  ]
-                ],
-                "value": "hidden"
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 1",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              },
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 2",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "preventDuplicateAllies": {
-            "actions": [
-              {
-                "actionType": "remove",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 2",
-                    "ranks"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Allied faction 1",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 1",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 50
-          },
-          "preventDuplicateFactions": {
-            "actions": [
-              {
-                "actionType": "remove",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 1",
-                    "ranks"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "remove",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Allied faction 2",
-                    "ranks"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Faction",
-                  "value"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Faction",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 50
-          },
-          "removeTextWhenUnits": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "text"
-                  ]
-                ],
-                "value": null
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "SUM",
-                "paths": [
-                  [
-                    "{self}",
-                    "tally",
-                    "included"
-                  ]
-                ],
-                "value": 0
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 0
-          },
-          "Select your Detachment.": {
-            "evals": [
-              {
-                "actionable": true,
-                "min": 1,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Detachment",
-                    "value"
-                  ]
-                ]
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "warning"
-          },
-          "Select your Warlord.": {
-            "evals": [
-              {
-                "actionable": true,
-                "min": 1,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "tracked",
-                    "Warlord"
-                  ]
-                ]
-              },
-              {
-                "actionable": true,
-                "min": 1,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "tally",
-                    "Character"
-                  ]
-                ]
-              }
-            ],
-            "evaluate": "OR",
-            "failState": "error"
-          },
-          "setCustomMax": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Points",
-                    "max"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "stats",
-                  "Max Points",
-                  "value"
-                ]
-              },
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Max Points",
-                    "visibility"
-                  ]
-                ],
-                "value": "normal"
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Battle Size",
-                    "value"
-                  ]
-                ],
-                "value": "custom"
-              }
-            ],
-            "evaluate": "OR",
-            "failState": "pass",
-            "order": 2
-          },
-          "setMaxes": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Points",
-                    "max"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "tracked",
-                  "maxPoints"
-                ]
-              },
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Detachment Points",
-                    "max"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "tracked",
-                  "maxDP"
-                ]
-              },
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Enhancements",
-                    "max"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "tracked",
-                  "maxEnhancements"
-                ]
-              },
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Enhancement Count",
-                    "max"
-                  ]
-                ],
-                "value": [
-                  "{self}",
-                  "tracked",
-                  "maxEnhancements"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": true,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Battle Size",
-                    "value"
-                  ]
-                ],
-                "value": "custom"
-              }
-            ],
-            "evaluate": "OR",
-            "failState": "pass",
-            "order": 2
-          },
-          "subtractBS": {
-            "actions": [
-              {
-                "actionType": "modify",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Blackstone Frg.",
-                    "value"
-                  ]
-                ],
-                "value": [
-                  "{this}",
-                  "evals",
-                  "0",
-                  "result",
-                  "integer"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "equation": {
-                  "operator": "T*O",
-                  "value": -1
-                },
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "tracked",
-                    "Blackstone"
-                  ]
-                ]
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "subtractRP": {
-            "actions": [
-              {
-                "actionType": "modify",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Requisition Pts",
-                    "value"
-                  ]
-                ],
-                "value": [
-                  "{this}",
-                  "evals",
-                  "0",
-                  "result",
-                  "integer"
-                ]
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "equation": {
-                  "operator": "T*O",
-                  "value": -1
-                },
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "tracked",
-                    "RP"
-                  ]
-                ]
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "useCrusade": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    [
-                      "Crusade Pts",
-                      "Requisition Pts",
-                      "Battle Tally",
-                      "Campaigns"
-                    ],
-                    "visibility"
-                  ]
-                ],
-                "value": "normal"
-              },
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Mission",
-                    "value"
-                  ]
-                ],
-                "value": "-"
-              },
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Mission",
-                    "visibility"
-                  ]
-                ],
-                "value": "hidden"
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Play",
-                    "value"
-                  ]
-                ],
-                "value": "Narrative"
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "usePariahNexus": {
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "traits",
-                    "classification",
-                    "Order of Battle",
-                    "stats",
-                    "Blackstone Fragments",
-                    "visibility"
-                  ]
-                ],
-                "value": "normal"
-              },
-              {
-                "actionType": "add",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "assets",
-                    "classIdentity",
-                    "Unit",
-                    "allowed",
-                    "items"
-                  ]
-                ],
-                "value": "Alliance Upgrade§Might of Antiquity"
-              }
-            ],
-            "evals": [
-              {
-                "actionable": true,
-                "min": 1,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "tracked",
-                    "Pariah Nexus"
-                  ]
-                ]
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass"
-          },
-          "incursionSingle3DPDetachment": {
-            "evals": [
-              {
-                "actionable": true,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Battle Size",
-                    "value"
-                  ]
-                ],
-                "value": "Incursion"
-              },
-              {
-                "actionable": true,
-                "max": 1,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Detachment",
-                    "value"
-                  ]
-                ]
-              }
-            ],
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Detachment Points",
-                    "max"
-                  ]
-                ],
-                "value": 3
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 3
-          },
-          "roundEnhancementCount": {
-            "evals": [
-              {
-                "actionable": true,
-                "equation": {
-                  "operator": "T+O",
-                  "value": 0.5
-                },
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Enhancements",
-                    "value"
-                  ]
-                ]
-              }
-            ],
-            "actions": [
-              {
-                "actionType": "set",
-                "iterations": 1,
-                "paths": [
-                  [
-                    "{self}",
-                    "stats",
-                    "Enhancement Count",
-                    "value"
-                  ]
-                ],
-                "value": [
-                  "{this}",
-                  "evals",
-                  "0",
-                  "result",
-                  "integer"
-                ]
-              }
-            ],
-            "evaluate": "AND",
-            "failState": "pass",
-            "order": 60
-          }
-        },
-        "stats": {
-          "Allied faction 1": {
-            "label": "Allied Faction",
-            "ranks": {
-              "-": {
-                "order": 0
-              }
-            },
-            "statOrder": 5,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "hidden"
-          },
-          "Allied faction 2": {
-            "label": "Allied Faction",
-            "ranks": {
-              "-": {
-                "order": 0
-              }
-            },
-            "statOrder": 6,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "hidden"
-          },
-          "Ally 1 Points": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "statOrder": 2,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Ally 2 Points": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "statOrder": 3,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Battle Size": {
-            "dynamic": true,
-            "increment": {},
-            "ranks": {
-              "custom": {
-                "order": 0,
-                "tracking": {
-                  "maxDP": 3,
-                  "maxUnits": 3
-                }
-              },
-              "Incursion": {
-                "order": 1,
-                "tracking": {
-                  "maxDP": 2,
-                  "maxPoints": 1000,
-                  "maxUnits": 2,
-                  "maxEnhancements": 2
-                }
-              },
-              "Strike Force": {
-                "order": 2,
-                "tracking": {
-                  "maxDP": 3,
-                  "maxPoints": 2000,
-                  "maxUnits": 3,
-                  "maxEnhancements": 4
-                }
-              },
-              "Onslaught": {
-                "order": 3,
-                "tracking": {
-                  "maxDP": 3,
-                  "maxPoints": 3000,
-                  "maxUnits": 3,
-                  "maxEnhancements": 4
-                }
-              }
-            },
-            "statOrder": 1,
-            "statType": "rank",
-            "value": "Strike Force",
-            "visibility": "normal"
-          },
-          "Blackstone Frg.": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "min": 0,
-            "statOrder": 4,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Campaigns": {
-            "dynamic": true,
-            "group": "Crusade",
-            "groupOrder": 11,
-            "increment": {
-              "value": 1
-            },
-            "min": 1,
-            "statOrder": 4,
-            "statType": "numeric",
-            "value": 1,
-            "visibility": "hidden"
-          },
-          "Character": {
-            "min": 1,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Crusade Pts": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "statOrder": 10,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Detachment": {
-            "dynamic": true,
-            "multiSelect": 0,
-            "statOrder": 4,
-            "statType": "rank",
-            "value": [],
-            "visibility": "always"
-          },
-          "Detachment Points": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "label": "DPs",
-            "max": 3,
-            "statOrder": 2,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "normal"
-          },
-          "Faction": {
-            "dynamic": true,
-            "ranks": {
-              "-": {
-                "order": 0
-              }
-            },
-            "statOrder": 3,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "always"
-          },
-          "Faction Group": {
-            "dynamic": true,
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Imperium": {
-                "order": 1,
-                "term": "Imperium Faction"
-              },
-              "Chaos": {
-                "order": 2,
-                "term": "Chaos Faction"
-              },
-              "Xenos": {
-                "order": 3,
-                "term": "Xenos Faction"
-              }
-            },
-            "statOrder": 2,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "active"
-          },
-          "Legends": {
-            "dynamic": true,
-            "group": "Misc.",
-            "groupOrder": 2,
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "✓": {
-                "order": 1
-              }
-            },
-            "statOrder": 1,
-            "statType": "rank",
-            "value": "-",
-            "visibility": "normal"
-          },
-          "Max Points": {
-            "dynamic": true,
-            "increment": {
-              "value": 500
-            },
-            "min": 0,
-            "statOrder": 1,
-            "statType": "numeric",
-            "value": 500,
-            "visibility": "hidden"
-          },
-          "Mission": {
-            "dynamic": true,
-            "group": "Misc.",
-            "groupOrder": 2,
-            "ranks": {
-              "-": {
-                "order": 0
-              },
-              "Leviathan": {
-                "order": 1
-              }
-            },
-            "statType": "rank",
-            "value": "Leviathan",
-            "visibility": "hidden"
-          },
-          "Play": {
-            "dynamic": true,
-            "group": "Misc.",
-            "groupOrder": 2,
-            "ranks": {
-              "Matched": {
-                "order": 0
-              },
-              "Narrative": {
-                "order": 1
-              }
-            },
-            "statOrder": 2,
-            "statType": "rank",
-            "value": "Matched",
-            "visibility": "normal"
-          },
-          "Points": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "statOrder": 1,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "normal"
-          },
-          "Requisition Pts": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "max": 10,
-            "min": 0,
-            "statOrder": 4,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 5,
-            "visibility": "hidden"
-          },
-          "Enhancements": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "label": "Enhancements",
-            "statOrder": 3,
-            "statType": "numeric",
-            "tracked": true,
-            "value": 0,
-            "visibility": "hidden"
-          },
-          "Enhancement Count": {
-            "group": "Cost",
-            "groupOrder": 0,
-            "label": "Enhancements",
-            "statOrder": 3,
-            "statType": "numeric",
-            "value": 0,
-            "visibility": "normal"
-          }
-        },
-        "text": "### Creating Your 40k Roster\n\n*This message will disappear after you add your first unit.*\n\n1. Adjust overall roster settings at the top 👆\n2. Add units from the inventory on the right 👉 (*If using a narrow screen, swipe OR click the lower-right button to access the inventory*)\n3. Edit units by modifying their statline or individual models.\n   * Model count is often controlled by a single \"Models\" stat.\n   * Simple upgrades can be done using dropdown menus in the unit.\n   * For more complex loadouts requiring single-model adjustments, do one of the following:\n      * Add a new model from the inventory\n      * Split apart a stack of models using the provided button:&nbsp;<i class=\"mdi mdi-vector-arrange-below ng-star-inserted\"></i>\n\n      This will create separate models for loadout-editing while maintaining the overall model quantity."
-      },
       "Stratagem§Command Re-roll": {
         "keywords": {
           "Keywords": [
@@ -15703,7 +15712,6 @@
         },
         "text": "**WHEN**: Your Charge phase, just after a Vehicle unit from your army ends a Charge move.\n\n**TARGET**: That Vehicle unit.\n\n**EFFECT**: Select one enemy unit within Engagement Range of your unit, and select one Vehicle model in your unit that is within Engagement Range of that enemy unit. Roll a number of D6 equal to the Toughness characteristic of the selected Vehicle model. For each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds)."
       },
-      "Stratagems§Stratagems": {},
       "Tyrannic Relic§Archeotech Nano-Med": {
         "keywords": {
           "Tags": [
@@ -17262,17 +17270,13 @@
               "Quad-gun": {
                 "order": 0,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Aegis Defence Line with Weapon Emplacement—Quad-gun"
-                  }
+                  "Ranged Weapon§Aegis Defence Line with Weapon Emplacement—Quad-gun"
                 ]
               },
               "Icarus lascannon": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Aegis Defence Line with Weapon Emplacement—Icarus lascannon"
-                  }
+                  "Ranged Weapon§Aegis Defence Line with Weapon Emplacement—Icarus lascannon"
                 ]
               }
             },
@@ -17378,25 +17382,19 @@
               "Comms Antenna": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Wargear§Comms Antenna"
-                  }
+                  "Wargear§Comms Antenna"
                 ]
               },
               "Quad-gun": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Bastion—Quad-gun"
-                  }
+                  "Ranged Weapon§Bastion—Quad-gun"
                 ]
               },
               "Icarus lascannon": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Bastion—Icarus lascannon"
-                  }
+                  "Ranged Weapon§Bastion—Icarus lascannon"
                 ]
               }
             },
@@ -17506,9 +17504,7 @@
                   "main1": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
                 ]
               },
               "Castellum battle cannon": {
@@ -17517,9 +17513,7 @@
                   "main2": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum battle cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum battle cannon"
                 ]
               },
               "Castellum Icarus quad lascannon": {
@@ -17528,9 +17522,7 @@
                   "main3": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum Icarus quad lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum Icarus quad lascannon"
                 ]
               },
               "Multi-melta": {
@@ -17539,9 +17531,7 @@
                   "main4": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Multi-melta"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Multi-melta"
                 ]
               },
               "Twin heavy bolter": {
@@ -17550,9 +17540,7 @@
                   "main5": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
                 ]
               },
               "Twin assault cannon": {
@@ -17561,9 +17549,7 @@
                   "main6": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
                 ]
               },
               "Twin heavy flamer": {
@@ -17572,9 +17558,7 @@
                   "main7": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
                 ]
               },
               "Twin lascannon": {
@@ -17583,9 +17567,7 @@
                   "main8": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin lascannon"
                 ]
               },
               "Whirlwind castellan launcher": {
@@ -17594,9 +17576,7 @@
                   "main9": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Whirlwind castellan launcher"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Whirlwind castellan launcher"
                 ]
               },
               "Comms Antenna": {
@@ -17605,9 +17585,7 @@
                   "main10": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Wargear§Comms Antenna"
-                  }
+                  "Wargear§Comms Antenna"
                 ]
               }
             },
@@ -17629,9 +17607,7 @@
                   "main1": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
                 ]
               },
               "Castellum battle cannon": {
@@ -17640,9 +17616,7 @@
                   "main2": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum battle cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum battle cannon"
                 ]
               },
               "Castellum Icarus quad lascannon": {
@@ -17651,9 +17625,7 @@
                   "main3": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum Icarus quad lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum Icarus quad lascannon"
                 ]
               },
               "Multi-melta": {
@@ -17662,9 +17634,7 @@
                   "main4": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Multi-melta"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Multi-melta"
                 ]
               },
               "Twin heavy bolter": {
@@ -17673,9 +17643,7 @@
                   "main5": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
                 ]
               },
               "Twin assault cannon": {
@@ -17684,9 +17652,7 @@
                   "main6": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
                 ]
               },
               "Twin heavy flamer": {
@@ -17695,9 +17661,7 @@
                   "main7": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
                 ]
               },
               "Twin lascannon": {
@@ -17706,9 +17670,7 @@
                   "main8": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin lascannon"
                 ]
               },
               "Whirlwind castellan launcher": {
@@ -17717,9 +17679,7 @@
                   "main9": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Whirlwind castellan launcher"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Whirlwind castellan launcher"
                 ]
               },
               "Comms Antenna": {
@@ -17728,9 +17688,7 @@
                   "main10": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Wargear§Comms Antenna"
-                  }
+                  "Wargear§Comms Antenna"
                 ]
               }
             },
@@ -17835,9 +17793,7 @@
                   "secondary1": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
                 ]
               },
               "Multi-melta": {
@@ -17846,9 +17802,7 @@
                   "secondary2": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Multi-melta"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Multi-melta"
                 ]
               },
               "Twin assault cannon": {
@@ -17857,9 +17811,7 @@
                   "secondary3": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
                 ]
               },
               "Twin heavy bolter": {
@@ -17868,9 +17820,7 @@
                   "secondary4": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
                 ]
               },
               "Twin heavy flamer": {
@@ -17879,9 +17829,7 @@
                   "secondary5": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
                 ]
               },
               "Twin lascannon": {
@@ -17890,9 +17838,7 @@
                   "secondary6": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin lascannon"
                 ]
               }
             },
@@ -17914,9 +17860,7 @@
                   "secondary1": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
                 ]
               },
               "Multi-melta": {
@@ -17925,9 +17869,7 @@
                   "secondary2": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Multi-melta"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Multi-melta"
                 ]
               },
               "Twin assault cannon": {
@@ -17936,9 +17878,7 @@
                   "secondary3": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
                 ]
               },
               "Twin heavy bolter": {
@@ -17947,9 +17887,7 @@
                   "secondary4": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
                 ]
               },
               "Twin heavy flamer": {
@@ -17958,9 +17896,7 @@
                   "secondary5": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
                 ]
               },
               "Twin lascannon": {
@@ -17969,9 +17905,7 @@
                   "secondary6": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin lascannon"
                 ]
               }
             },
@@ -17993,9 +17927,7 @@
                   "secondary1": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Castellum air defence missiles"
                 ]
               },
               "Multi-melta": {
@@ -18004,9 +17936,7 @@
                   "secondary2": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Multi-melta"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Multi-melta"
                 ]
               },
               "Twin assault cannon": {
@@ -18015,9 +17945,7 @@
                   "secondary3": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin assault cannon"
                 ]
               },
               "Twin heavy bolter": {
@@ -18026,9 +17954,7 @@
                   "secondary4": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
                 ]
               },
               "Twin heavy flamer": {
@@ -18037,9 +17963,7 @@
                   "secondary5": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
                 ]
               },
               "Twin lascannon": {
@@ -18048,9 +17972,7 @@
                   "secondary6": 1
                 },
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin lascannon"
                 ]
               }
             },
@@ -18187,25 +18109,19 @@
               "Quad lascannon": {
                 "order": 0,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Quad lascannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Quad lascannon"
                 ]
               },
               "Punisher gatling cannon": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Punisher gatling cannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Punisher gatling cannon"
                 ]
               },
               "Battle cannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Battle cannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Battle cannon"
                 ]
               }
             },
@@ -18221,25 +18137,19 @@
               "Quad lascannon": {
                 "order": 0,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Quad lascannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Quad lascannon"
                 ]
               },
               "Punisher gatling cannon": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Punisher gatling cannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Punisher gatling cannon"
                 ]
               },
               "Battle cannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Battle cannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Battle cannon"
                 ]
               }
             },
@@ -18258,25 +18168,19 @@
               "Comms Antenna": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Wargear§Comms Antenna"
-                  }
+                  "Wargear§Comms Antenna"
                 ]
               },
               "Icarus lascannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Icarus lascannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Icarus lascannon"
                 ]
               },
               "Quad-gun": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Quad-gun"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Quad-gun"
                 ]
               }
             },
@@ -18380,51 +18284,31 @@
               "1": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  }
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter"
                 ]
               },
               "2": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  }
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter",
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter"
                 ]
               },
               "3": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  }
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter",
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter",
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter"
                 ]
               },
               "4": {
                 "order": 4,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Fortress of Redemption—Heavy bolter"
-                  }
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter",
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter",
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter",
+                  "Ranged Weapon§Fortress of Redemption—Heavy bolter"
                 ]
               }
             },
@@ -18590,17 +18474,13 @@
               "Twin heavy bolter": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
                 ]
               },
               "Twin lascannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
                 ]
               }
             },
@@ -18619,17 +18499,13 @@
               "Twin heavy bolter": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
                 ]
               },
               "Twin lascannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
                 ]
               }
             },
@@ -18661,17 +18537,13 @@
               "Twin heavy bolter": {
                 "order": 0,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
                 ]
               },
               "Twin lascannon": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
                 ]
               }
             },
@@ -18687,17 +18559,13 @@
               "Twin heavy bolter": {
                 "order": 0,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin heavy bolter"
                 ]
               },
               "Twin lascannon": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
-                  }
+                  "Ranged Weapon§Imperial Fortress Walls—Twin lascannon"
                 ]
               }
             },
@@ -18784,51 +18652,31 @@
               "1": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               },
               "2": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               },
               "3": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               },
               "4": {
                 "order": 4,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               }
             },
@@ -19011,51 +18859,31 @@
               "1": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               },
               "2": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               },
               "3": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               },
               "4": {
                 "order": 4,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Macro-cannon Aquila Strongpoint—Heavy bolter"
                 ]
               }
             },
@@ -19077,89 +18905,67 @@
               "Primaris air defence missiles": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Primaris Redoubt—Primaris air defence missiles"
-                  }
+                  "Ranged Weapon§Primaris Redoubt—Primaris air defence missiles"
                 ]
               },
               "Battle cannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Firestorm Redoubt—Battle cannon"
-                  }
+                  "Ranged Weapon§Firestorm Redoubt—Battle cannon"
                 ]
               },
               "Primaris Icarus lascannon": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Primaris Redoubt—Primaris Icarus lascannon"
-                  }
+                  "Ranged Weapon§Primaris Redoubt—Primaris Icarus lascannon"
                 ]
               },
               "Primaris Icarus quad lascannon": {
                 "order": 4,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Primaris Redoubt—Primaris Icarus quad lascannon"
-                  }
+                  "Ranged Weapon§Primaris Redoubt—Primaris Icarus quad lascannon"
                 ]
               },
               "Multi-melta": {
                 "order": 5,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Multi-melta"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Multi-melta"
                 ]
               },
               "Primaris quad-gun": {
                 "order": 6,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Primaris Redoubt—Primaris quad-gun"
-                  }
+                  "Ranged Weapon§Primaris Redoubt—Primaris quad-gun"
                 ]
               },
               "Twin heavy bolter": {
                 "order": 7,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy bolter"
                 ]
               },
               "Twin heavy flamer": {
                 "order": 8,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin heavy flamer"
                 ]
               },
               "Twin lascannon": {
                 "order": 9,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Castellum Stronghold—Twin lascannon"
-                  }
+                  "Ranged Weapon§Castellum Stronghold—Twin lascannon"
                 ]
               },
               "Primaris castellan launcher": {
                 "order": 10,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Primaris Redoubt—Primaris castellan launcher"
-                  }
+                  "Ranged Weapon§Primaris Redoubt—Primaris castellan launcher"
                 ]
               },
               "Primaris vengeance launcher": {
                 "order": 11,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Primaris Redoubt—Primaris vengeance launcher"
-                  }
+                  "Ranged Weapon§Primaris Redoubt—Primaris vengeance launcher"
                 ]
               }
             },
@@ -19359,25 +19165,19 @@
               "Battle cannon": {
                 "order": 0,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vengeance Weapon Battery—Battle cannon"
-                  }
+                  "Ranged Weapon§Vengeance Weapon Battery—Battle cannon"
                 ]
               },
               "Quad-lascannon": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vengeance Weapon Battery—Quad-lascannon"
-                  }
+                  "Ranged Weapon§Vengeance Weapon Battery—Quad-lascannon"
                 ]
               },
               "Punisher gatling cannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vengeance Weapon Battery—Punisher gatling cannon"
-                  }
+                  "Ranged Weapon§Vengeance Weapon Battery—Punisher gatling cannon"
                 ]
               }
             },
@@ -19548,51 +19348,31 @@
               "1": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
                 ]
               },
               "2": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
                 ]
               },
               "3": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
                 ]
               },
               "4": {
                 "order": 4,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  },
-                  {
-                    "trait": "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
-                  }
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter",
+                  "Ranged Weapon§Vortex Missile Strongpoint—Heavy bolter"
                 ]
               }
             },
@@ -19690,25 +19470,19 @@
               "Comms Antenna": {
                 "order": 1,
                 "traits": [
-                  {
-                    "trait": "Wargear§Comms Antenna"
-                  }
+                  "Wargear§Comms Antenna"
                 ]
               },
               "Icarus lascannon": {
                 "order": 2,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Wall of Martyrs Bunker—Icarus lascannon"
-                  }
+                  "Ranged Weapon§Wall of Martyrs Bunker—Icarus lascannon"
                 ]
               },
               "Quad-gun": {
                 "order": 3,
                 "traits": [
-                  {
-                    "trait": "Ranged Weapon§Wall of Martyrs Bunker—Quad-gun"
-                  }
+                  "Ranged Weapon§Wall of Martyrs Bunker—Quad-gun"
                 ]
               }
             },
@@ -21261,8 +21035,6 @@
       "Ability§Nachmund Gauntlet — strategic goals": {
         "text": "Three phases; each alliance (Guardians, Despoilers, Marauders) has a strategic goal per phase, resolved with Strategic Asset Points at the four Sangua Terra strategic sites.\n\n**Phase 1.** COUNTER-STRATEGIES\nApply pressure wherever the foe shows their hand.\nREQUIREMENTSGUARDIANS ONLY\nYour alliance has gained more SAP than one or more other alliances.\nREWARDS+1 CONTROL LEVEL\nThis reward is claimed after all other alliances have claimed their rewards from Strategic Goals this phase. Your alliance gains +1 Control Level in each strategic site that one or more opposing alliances have increased their Control Level over this campaign phase.\nBLOODY WINNINGS\nDrive the enemy from your chosen territories and festoon the battlefield with gory trophies.\nREQUIREMENTSDESPOILERS ONLY\nSelect two strategic sites. Your alliance has assigned more SAP to those strategic sites than one or more other alliances (this does not need to be the same alliance for each selected strategic site).\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level in one strategic site where you are Establishing Foothold, and +1 Control Level in one strategic site where one or more opposing alliances are Establishing Foothold.\nUNOPPOSED GAINS\nWhile your enemies battle one another elsewhere, further your own insidious goals in the shadows.\nREQUIREMENTSMARAUDERS ONLY\nYour alliance has assigned 1 or more SAP to a strategic site where one or more one other alliances have not assigned SAP.\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level in each strategic site where your alliance has assigned SAP and where all other alliances have No Presence.\nDECISIVE FIRST STRIKE\nA swift and decisive strike achieves dominance.\nREQUIREMENTS\nSelect one strategic site. Your alliance has assigned more SAP to that strategic site than the combined SAP assigned to that strategic site of all other alliances.\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level in that strategic site.\nRECON IN FORCE\nBroad intelligence gathering allows for more informed strategic decisions as the war rages on.\nREQUIREMENTS\nYour alliance has assigned one or more SAP to each strategic site.\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level in each strategic site that your alliance has No Presence.\n\n**Phase 2.** CONSOLIDATE POSITION\nBuild on your successes by fortifying the ground you have already taken.\nREQUIREMENTSGUARDIANS ONLY\nSelect two strategic sites where your Control Level Securing Positions or better. Your alliance has assigned more SAP to those strategic sites than one or more other alliances (this does not need to be the same alliance for each selected strategic site).\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level in both of those strategic sites.\nWREST CONTROL\nThat which your foes prize must be torn from their grasp without mercy.\nREQUIREMENTSDESPOILERS ONLY\nSelect a strategic site controlled by one other alliance. This Strategic Goal is achieved if your alliance has assigned more SAP to it than that alliance has.\nREWARDS+2 CONTROL LEVEL\nYour alliance gains +2 Control Level at that strategic site.\nDARING RAIDS\nStriking and fading, you must harry your enemies to pillage their supplies and weaken their morale.\nREQUIREMENTSMARAUDERS ONLY\nYour alliance has assigned at least 1SAP per player in your alliance to three or more strategic sites.\nFor example, if your alliance had three players, your alliance would need to assign at least three Strategic Asset points to at least three different strategic sites to achieve this Strategic Goal.\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level at each strategic site where one or more opposing alliances have Establishing Foothold (or better).\nRAID SUPPLY LINES\nSever the foe’s lines of supply, reinforcement and communication to disrupt their plans.\nREQUIREMENTS\nSelect one strategic site. Your alliance has assigned more SAP to that strategic site than each other alliance, but your alliance’s Control Level has not increased in that strategic site.\nREWARDS-1 CONTROL LEVEL\nAll other alliances lose -1 Control Level in that strategic site.\nSHIFTING PRIORITIES\nDraw the enemy in then pivot swiftly to a new disposition, seizing vital territory in the process.\nREQUIREMENTS\nSelect two strategic sites where your alliance has Establishing Foothold (or better). Your alliance has at least 1SAP per player in your alliance assigned to those strategic sites.\nREWARDS\n-1 CONTROL LEVEL+3 CONTROL LEVEL\nYour alliance loses -1 Control Level in both of those strategic sites, but your alliance gains +3 Control Level in one other strategic site.\n\n**Phase 3.** STRATEGIC GAMBIT\nIf this grand gamble pays off it will strengthen your position across the city sprawl.\nREQUIREMENTS\nSelect two strategic sites. This Strategic Goal is achieved if your alliance has assigned the most SAP to each of those strategic sites.\nREWARDS\n-2 CONTROL LEVEL+1 CONTROL LEVEL\nYour alliance loses -2 Control Level from one of the selected strategic sites, but your alliance gains +1 Control Level in all other strategic sites.\nTIP THE SCALES\nA precisely measured application of force will set you ahead of your foes at the crucial moment.\nREQUIREMENTS\nSelect one strategic site. Your alliance has assigned more SAP to that strategic site than one or more other alliances.\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level at all strategic sites where you have the same Control Level as one or more other alliances.\nREINFORCE DEFENCES\nTransform hastily seized and bolstered portions of the cityscape into veritable fortresses.\nREQUIREMENTSGUARDIANS ONLY\nSelect all strategic sites that are Fortified. Your alliance has assigned more SAP to those strategic sites than one or more other alliances (this does not need to be the same alliance for each selected strategic site).\nREWARDS+1 CONTROL LEVEL\nYour alliance gains +1 Control Level in each strategic site your alliance has Fortified.\nRAZE DEFENCES\nShatter the enemy’s strongpoints and cast their banners into the dirt.\nREQUIREMENTSDESPOILERS ONLY\nSelect one strategic site where an opposing alliance has Fortified. This Strategic Goal is achieved if your alliance has assigned the most SAP to that strategic site.\nREWARDS-1 CONTROL LEVEL\nAll opposing alliances lose -1 Control Level in that strategic site.\nCUNNING FEINT\nWith the enemy convinced of your strategic goals, it is time to strike at your true target.\nREQUIREMENTSMARAUDERS ONLY\nSelect a strategic site where your alliance has Establishing Foothold (or better). This Strategic Goal is achieved if your alliance has not assigned any SAP to that strategic site and all opposing alliances have assigned 1 or more SAP to that strategic site.\nREWARDS\n-1 CONTROL LEVEL+2 CONTROL LEVEL\nYour alliance loses -1 Control Level at that strategic site, but your alliance gains +2 Control Level at any other strategic site.\n### Mighty Champions\nAs war spills from the Nachmund Gauntlet to engulf the worlds of the Sanctus Wall, so the scale of the conflict draws some of the galaxy’s greatest champions to join the fighting. The presence of even one such potent exemplar can inspire their followers to great deeds, while the personal intervention of such individuals can change the shape of entire battles.\nIn a Nachmund Gauntlet Campaign, players should inform the Campaign Master whenever an EPIC HERO unit is added to their Crusade force. The Campaign Master then assigns one of the following Crusade Abilities to an EPIC HERO model in that unit that best represents its lore and background. For each EPIC HERO unit in a player’s Crusade force, that player must increase their Crusade points total by 1. If an EPIC HERO unit contains two or more EPIC HERO models, the Campaign Master should select only one of those EPIC HERO models to have a Crusade Ability.\nHISTORICAL REFIGHT\nIf you are recreating the conflict in this very book, then Haarken Worldclaimer would be a Front-line Champion, Junith Eruita would be a Strategic Champion and Saint Celestine would be an Inspirational Champion.\nFRONT-LINE CHAMPIONS\nThese warriors are found where the fighting is thickest, using their hard-won experience to lead their troops to victory.\nCRUSADE ABILITY\nAt the declare Battle-formations step, select one Battle Trait. Until the end of the battle, this EPIC HERO model, and any unit they join, are considered to have this Battle Trait.\nSTRATEGIC CHAMPIONS\nIndividuals of this sort employ their vast and sweeping strategic insights to stack the odds in their armies’ favour.\nCRUSADE ABILITY\nIf your Crusade army includes one or more EPIC HERO models with this Crusade Ability, then at the Select Crusade Blessings step, roll one D6: on a 4+ select one of the following:\nIf you are the Underdog, you can select one additional Crusade Blessing.\nIf you are not the Underdog, you can select one Crusade Blessing, instead.\nNEMESIS CHAMPIONS\nWhether by the subtle arts of assassination or overt and spectacular duels, warriors such as this excel in felling the enemy’s leaders.\nCRUSADE ABILITY\nDuring the battle, if one or more enemy CHARACTER models are destroyed by an attack made by an EPIC HERO model (or a model in a unit it is attached to) with this Crusade Ability from your Crusade army, then at the Update Crusade Cards step, all units in your Crusade army gain an additional 1XP. If one of those destroyed enemy CHARACTER models was the enemy WARLORD, you also gain 1 Strategic Asset Point.\nINSPIRATIONAL CHAMPIONS\nThe mere presence of such iconic figures as these inspires incredible courage - or else terrified obedience - in their followers.\nCRUSADE ABILITY\nWhile an EPIC HERO model with this Crusade Ability is leading a unit, you can ignore any and/or all Battle Scars that Bodyguard unit has. In addition, if your Crusade army includes one or more EPIC HERO models with this Crusade Ability, at the end of the battle you can select one additional unit from your Crusade army to be Marked for Greatness.\nRESTORATIVE CHAMPIONS\nWhether through medical expertise, battlefield repairs or some more esoteric talents, these individuals bolster their armies’ ranks.\nCRUSADE ABILITY\nIf your Crusade army includes one or more EPIC HERO models with this Crusade Ability, during the Update Crusade Cards step you can re-roll failed Out of Action tests for units in your Crusade army.\nSUBTLE CHAMPIONS\nBy cunning sorcery, guileful shadow operations or other devious means, these warriors subtly influence the strategic picture.\nCRUSADE ABILITY\nIf your Crusade army includes one or more EPIC HERO models with this Crusade Ability, at the Determine Attacker and Defender step, you can re-roll your dice when determining who will be the Attacker and who will be the Defender.\nLOGISTICAL CHAMPIONS\nFocusing on the mechanisms and grand logistics of war, these individuals ensure excellent support for their armies.\nCRUSADE ABILITY\nIf your Crusade army includes one or more EPIC HERO models with this Crusade Ability, during the Determine Victor step, if you were the Victor of that battle, after gaining the Victor Bonus for that Crusade Mission, you gain that Victor bonus a second time.\n### Crusade Badges"
       }
-    },
-    "gameModes": {},
-    "theme": {}
+    }
   }
 }

@@ -25,7 +25,7 @@ https://raw.githubusercontent.com/RosterizerData/Warhammer40k11e/main/SM_Dark_An
 #### Astartes: Deathwatch
 https://raw.githubusercontent.com/RosterizerData/Warhammer40k11e/main/SM_Deathwatch.rulebook
 
-### Astartes: Space_Wolves
+#### Astartes: Space_Wolves
 https://raw.githubusercontent.com/RosterizerData/Warhammer40k11e/main/SM_Space_Wolves.rulebook
 
 ### Adepta_Sororitas
