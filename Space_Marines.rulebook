@@ -1,6 +1,6 @@
 {
   "name": "Space Marines 11e",
-  "revision": "11.3.0",
+  "revision": "11.3.1",
   "game": "Warhammer 40k 11th Edition",
   "genre": "sci-fi",
   "publisher": "Games Workshop",
@@ -1857,8 +1857,8 @@
             "evals": [
               {
                 "actionable": true,
-                "min": 1,
-                "not": false,
+                "value": "",
+                "not": true,
                 "operator": "AND",
                 "paths": [
                   [
