@@ -1,6 +1,6 @@
 {
   "name": "Chaos Knights 11e",
-  "revision": "11.3.0",
+  "revision": "11.3.1",
   "game": "Warhammer 40k 11th Edition",
   "genre": "sci-fi",
   "publisher": "Games Workshop",
@@ -2214,14 +2214,7 @@
             "value": 20
           }
         },
-        "text": "**WAR DOG** model only. While a friendly **WAR DOG** model is within 6\" of the bearer, each time that model makes an attack, re-roll a Wound roll of 1.",
-        "removed": {
-          "keywords": {
-            "Tags": [
-              "Character Only"
-            ]
-          }
-        }
+        "text": "**WAR DOG** model only. While a friendly **WAR DOG** model is within 6\" of the bearer, each time that model makes an attack, re-roll a Wound roll of 1."
       },
       "Enhancement§Fleshmetal Fusion": {
         "keywords": {
@@ -2520,14 +2513,7 @@
             "value": 10
           }
         },
-        "text": "**WAR DOG** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability.",
-        "removed": {
-          "keywords": {
-            "Tags": [
-              "Character Only"
-            ]
-          }
-        }
+        "text": "**WAR DOG** model only. The bearer’s ranged weapons have the **[ASSAULT]** ability."
       },
       "Enhancement§Malevolent Heraldry": {
         "keywords": {
@@ -2702,14 +2688,7 @@
             "value": 15
           }
         },
-        "text": "**WAR DOG** model only. Each time an attack targets the bearer, worsen the Armour Penetration characteristic of that attack by 1.",
-        "removed": {
-          "keywords": {
-            "Tags": [
-              "Character Only"
-            ]
-          }
-        }
+        "text": "**WAR DOG** model only. Each time an attack targets the bearer, worsen the Armour Penetration characteristic of that attack by 1."
       },
       "Enhancement§Preyslayer’s Mantle": {
         "keywords": {
@@ -2743,13 +2722,6 @@
             ],
             "evaluate": "AND",
             "failState": "error"
-          }
-        },
-        "removed": {
-          "keywords": {
-            "Tags": [
-              "Character Only"
-            ]
           }
         }
       },

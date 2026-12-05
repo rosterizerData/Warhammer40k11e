@@ -1,6 +1,6 @@
 {
   "name": "40k 11e",
-  "revision": "11.3.2",
+  "revision": "11.3.3",
   "game": "Warhammer 40k 11th Edition",
   "schemaVersion": "1.0.1",
   "genre": "sci-fi",
@@ -8052,19 +8052,6 @@
                   ]
                 ],
                 "value": "Character"
-              },
-              {
-                "actionable": true,
-                "min": 1,
-                "not": false,
-                "operator": "AND",
-                "paths": [
-                  [
-                    "{self}",
-                    "allowed",
-                    "items"
-                  ]
-                ]
               }
             ],
             "actions": [
